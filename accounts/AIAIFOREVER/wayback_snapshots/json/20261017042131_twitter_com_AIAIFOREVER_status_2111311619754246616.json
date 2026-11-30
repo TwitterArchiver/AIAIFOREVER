@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2111156659494019157",
+    "created_at": "2026-10-17T04:21:31.000Z",
+    "display_text_range": [
+      11,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T05:21:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111311619754246616"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2086057044662992896",
+          "start": 0,
+          "username": "Link_inku"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111311619754246616",
+    "in_reply_to_user_id": "2086057044662992896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111156659494019157",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Link_inku 她的声音好尖然后很btd很炒作"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2111156659494019157",
+        "created_at": "2026-10-17T04:21:31.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:21:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111311619754246616"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2086057044662992896",
+              "start": 0,
+              "username": "Link_inku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111311619754246616",
+        "in_reply_to_user_id": "2086057044662992896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111156659494019157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Link_inku 她的声音好尖然后很btd很炒作"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086057044662992896",
+        "conversation_id": "2111156659494019157",
+        "created_at": "2026-10-16T18:05:45.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:05:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111156659494019157"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111156659494019157",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 537,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我特别讨厌dy那个💰👁️🍑 我感觉她头发好乱美颜好丑而且视频特别吵…一千次超绝不经意提起自己以前当地偶的事。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111311619754246616",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 480,
+          "following_count": 436,
+          "like_count": 11452,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 2561
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T11:51:14.000Z",
+        "description": "前世@ink_linku\nDM挑感兴趣的回(´-ω-`)\n低能量老鼠人不加v查成分回fo\n低浮上",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "ink_linku"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ink_linku",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ink_linku",
+                "start": 0,
+                "url": "https://t.co/CH40glCF8D"
+              }
+            ]
+          }
+        },
+        "id": "2086057044662992896",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2111163471052394634",
+        "name": "Misty",
+        "pinned_tweet_id": "2086065714083852578",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086057044662992896/1786190510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086057976742174721/1VjN5tRK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1365,
+          "following_count": 162,
+          "like_count": 1418,
+          "listed_count": 1,
+          "media_count": 177,
+          "tweet_count": 1506
+        },
+        "url": "https://t.co/CH40glCF8D",
+        "username": "Link_inku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118844844030525440"
+      ],
+      "media_source_tweet_id": [
+        "2118844850674299148"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "conversation_id": "2119126634473427182",
+    "created_at": "2026-11-07T17:55:35.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T18:55:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119126634473427182"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1041938828682911744",
+          "start": 3,
+          "username": "amane_bushi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/d8XzVglXt0",
+          "end": 63,
+          "expanded_url": "https://x.com/amane_bushi/status/2118844850674299148/photo/1",
+          "media_key": "3_2118844844030525440",
+          "start": 40,
+          "url": "https://t.co/d8XzVglXt0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119126634473427182",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118844844030525440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 354
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118844850674299148",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @amane_bushi: おはねす☀️\n今日も一日頑張ろ1日頑張ろう💪 https://t.co/d8XzVglXt0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118844844030525440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWemKNabgAAdcxa.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118844844030525440"
+          ],
+          "media_source_tweet_id": [
+            "2118844850674299148"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "conversation_id": "2119126634473427182",
+        "created_at": "2026-11-07T17:55:35.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:55:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119126634473427182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1041938828682911744",
+              "start": 3,
+              "username": "amane_bushi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d8XzVglXt0",
+              "end": 63,
+              "expanded_url": "https://x.com/amane_bushi/status/2118844850674299148/photo/1",
+              "media_key": "3_2118844844030525440",
+              "start": 40,
+              "url": "https://t.co/d8XzVglXt0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119126634473427182",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118844844030525440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 354
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118844850674299148",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @amane_bushi: おはねす☀️\n今日も一日頑張ろ1日頑張ろう💪 https://t.co/d8XzVglXt0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118844844030525440"
+          ]
+        },
+        "author_id": "1041938828682911744",
+        "conversation_id": "2118844850674299148",
+        "created_at": "2026-11-06T23:15:53.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T00:15:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118844850674299148"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d8XzVglXt0",
+              "end": 46,
+              "expanded_url": "https://x.com/amane_bushi/status/2118844850674299148/photo/1",
+              "media_key": "3_2118844844030525440",
+              "start": 23,
+              "url": "https://t.co/d8XzVglXt0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118844850674299148",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118844844030525440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 49311,
+          "like_count": 3422,
+          "quote_count": 8,
+          "reply_count": 108,
+          "retweet_count": 354
+        },
+        "reply_settings": "everyone",
+        "text": "おはねす☀️\n今日も一日頑張ろ1日頑張ろう💪 https://t.co/d8XzVglXt0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119126634473427182",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 498,
+          "following_count": 446,
+          "like_count": 12214,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 2728
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-18T06:35:49.000Z",
+        "description": "響 所属🌱 #蓮ノ空 #lovelive 桂城泉 #アニメ100カノ 原賀胡桃 #バンドリ 倉田ましろ #D4DJ 春日春奈 #ヴァンガード 大倉メグミ #温泉むすめ かみのやま庵 #仮面ライダー555 #Vシネ555 スマートレディ 等…/ #あまうぇぶ📻/ #あまね部🦈📺",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "蓮ノ空"
+              },
+              {
+                "end": 20,
+                "start": 11,
+                "tag": "lovelive"
+              },
+              {
+                "end": 34,
+                "start": 25,
+                "tag": "アニメ100カノ"
+              },
+              {
+                "end": 45,
+                "start": 40,
+                "tag": "バンドリ"
+              },
+              {
+                "end": 57,
+                "start": 52,
+                "tag": "D4DJ"
+              },
+              {
+                "end": 70,
+                "start": 63,
+                "tag": "ヴァンガード"
+              },
+              {
+                "end": 83,
+                "start": 77,
+                "tag": "温泉むすめ"
+              },
+              {
+                "end": 101,
+                "start": 91,
+                "tag": "仮面ライダー555"
+              },
+              {
+                "end": 109,
+                "start": 102,
+                "tag": "Vシネ555"
+              },
+              {
+                "end": 128,
+                "start": 122,
+                "tag": "あまうぇぶ"
+              },
+              {
+                "end": 136,
+                "start": 131,
+                "tag": "あまね部"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hibiki-cast.jp/hibiki_f/shind…",
+                "end": 23,
+                "expanded_url": "https://hibiki-cast.jp/hibiki_f/shindou_amane/",
+                "start": 0,
+                "url": "https://t.co/MTfQVgqlwK"
+              }
+            ]
+          }
+        },
+        "id": "1041938828682911744",
+        "is_identity_verified": true,
+        "location": "愛知県出身🌱/山形県上山市 かみのやまアンバサダー🍐",
+        "most_recent_tweet_id": "2119052349918548355",
+        "name": "進藤あまね",
+        "pinned_tweet_id": "2107090298518274192",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1041938828682911744/1668749497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913618796620967936/0hmjTtMc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283604,
+          "following_count": 930,
+          "like_count": 65631,
+          "listed_count": 3276,
+          "media_count": 5415,
+          "tweet_count": 34488
+        },
+        "url": "https://t.co/MTfQVgqlwK",
+        "username": "amane_bushi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2125093594101109211",
+    "created_at": "2026-11-24T05:06:09.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T06:06:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125093594101109211"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125093594101109211",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你妈逼弱智是不是，他妈的哈皮马因为AI的事吵了多久，正常玩家都在抵制AI创作，现在游戏死了大家维权，你还他妈的搬出一堆豆包文案豆包图，说感觉自己这些AI味也不重，还卖可怜说不知道为什么都要骂AI，自己和豆包聊了好几个小时才弄出来的。。。大姐别招笑了，你妈死了我用豆包给你生成一个好不好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2125093594101109211",
+        "created_at": "2026-11-24T05:06:09.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:06:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125093594101109211"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125093594101109211",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你妈逼弱智是不是，他妈的哈皮马因为AI的事吵了多久，正常玩家都在抵制AI创作，现在游戏死了大家维权，你还他妈的搬出一堆豆包文案豆包图，说感觉自己这些AI味也不重，还卖可怜说不知道为什么都要骂AI，自己和豆包聊了好几个小时才弄出来的。。。大姐别招笑了，你妈死了我用豆包给你生成一个好不好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125093594101109211",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 470,
+          "like_count": 12759,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 2930
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

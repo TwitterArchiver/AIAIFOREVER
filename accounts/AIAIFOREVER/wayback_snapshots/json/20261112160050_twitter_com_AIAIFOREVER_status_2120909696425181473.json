@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120909696425181473",
+    "created_at": "2026-11-12T16:00:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T17:00:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120909696425181473"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2107689191115218944",
+          "start": 3,
+          "username": "knd_izp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120909696425181473",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10770
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120487537622049092",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @knd_izp: ちんこギンギンにした男4人(俺を含む)を寝かせてその上向きちんこを並べて11/11、ボッキーの日ってのをやろうと思ったんだけど1番左担当の友達のちんこが曲がりすぎてたのと俺のちんこが小さすぎて9.11と勘違いされてブチ切れたアメリカ人とムスリムに襲撃さ…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120909696425181473",
+        "created_at": "2026-11-12T16:00:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:00:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120909696425181473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2107689191115218944",
+              "start": 3,
+              "username": "knd_izp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120909696425181473",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10770
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120487537622049092",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @knd_izp: ちんこギンギンにした男4人(俺を含む)を寝かせてその上向きちんこを並べて11/11、ボッキーの日ってのをやろうと思ったんだけど1番左担当の友達のちんこが曲がりすぎてたのと俺のちんこが小さすぎて9.11と勘違いされてブチ切れたアメリカ人とムスリムに襲撃さ…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107689191115218944",
+        "conversation_id": "2120487537622049092",
+        "created_at": "2026-11-11T12:03:20.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:03:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120487537622049092"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120487537622049092",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11479,
+          "impression_count": 5568247,
+          "like_count": 137904,
+          "quote_count": 966,
+          "reply_count": 289,
+          "retweet_count": 10770
+        },
+        "reply_settings": "everyone",
+        "text": "ちんこギンギンにした男4人(俺を含む)を寝かせてその上向きちんこを並べて11/11、ボッキーの日ってのをやろうと思ったんだけど1番左担当の友達のちんこが曲がりすぎてたのと俺のちんこが小さすぎて9.11と勘違いされてブチ切れたアメリカ人とムスリムに襲撃されて死んだ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120909696425181473",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 466,
+          "like_count": 12388,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2799
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T04:30:28.000Z",
+        "description": "アッラ〜‼️(ビックリ仰天)\nサブhttps://t.co/srjPBfIaH2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/va_suv?s=11",
+                "end": 40,
+                "expanded_url": "https://x.com/va_suv?s=11",
+                "start": 17,
+                "url": "https://t.co/srjPBfIaH2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/x7q0975yfkblmr…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/x7q0975yfkblmr0?t=nGC30v&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/Zf62KUTgYY"
+              }
+            ]
+          }
+        },
+        "id": "2107689191115218944",
+        "is_identity_verified": false,
+        "location": "ネタツイッタラーノリチガ界隈",
+        "most_recent_tweet_id": "2120906680938672318",
+        "name": "ヴァ銀杏",
+        "pinned_tweet_id": "2114274768820248769",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107689191115218944/1791778149",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107690332238598144/FpMbC9gf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 834,
+          "following_count": 584,
+          "like_count": 2738,
+          "listed_count": 0,
+          "media_count": 252,
+          "tweet_count": 1947
+        },
+        "url": "https://t.co/Zf62KUTgYY",
+        "username": "knd_izp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

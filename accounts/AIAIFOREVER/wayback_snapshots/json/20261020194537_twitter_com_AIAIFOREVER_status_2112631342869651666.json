@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2112631342869651666",
+    "created_at": "2026-10-20T19:45:37.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T20:45:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112631342869651666"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2088921560367407104",
+          "start": 3,
+          "username": "rainyuovo07"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112631342869651666",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112571660327137350",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rainyuovo07: 我总是对于幸福这件事很惶恐。每次有人说喜欢我，我马上就会试图推开对方，摊开我身上的所有缺点一件一件讲给对方听，来证明自己不值得被对方喜欢。即使确认了被喜欢，往后的每一刻我也会都活在这种喜欢随时会被收回的恐惧之下。为了逃避长久的痛苦，我会反复拒绝…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2112631342869651666",
+        "created_at": "2026-10-20T19:45:37.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T20:45:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112631342869651666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2088921560367407104",
+              "start": 3,
+              "username": "rainyuovo07"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112631342869651666",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112571660327137350",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rainyuovo07: 我总是对于幸福这件事很惶恐。每次有人说喜欢我，我马上就会试图推开对方，摊开我身上的所有缺点一件一件讲给对方听，来证明自己不值得被对方喜欢。即使确认了被喜欢，往后的每一刻我也会都活在这种喜欢随时会被收回的恐惧之下。为了逃避长久的痛苦，我会反复拒绝…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088921560367407104",
+        "conversation_id": "2112571660327137350",
+        "created_at": "2026-10-20T15:48:28.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:48:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112571660327137350"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112571660327137350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 316,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我总是对于幸福这件事很惶恐。每次有人说喜欢我，我马上就会试图推开对方，摊开我身上的所有缺点一件一件讲给对方听，来证明自己不值得被对方喜欢。即使确认了被喜欢，往后的每一刻我也会都活在这种喜欢随时会被收回的恐惧之下。为了逃避长久的痛苦，我会反复拒绝片刻的幸福。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112631342869651666",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 475,
+          "following_count": 434,
+          "like_count": 11597,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 2601
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T09:34:15.000Z",
+        "description": "live a real life\n防走丢@Miao991ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 20,
+                "username": "Miao991ovo"
+              }
+            ]
+          }
+        },
+        "id": "2088921560367407104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112591478556094551",
+        "name": "real",
+        "pinned_tweet_id": "2088925374977810938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088921560367407104/1786873135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088922572075524096/0ePta9k0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182,
+          "following_count": 48,
+          "like_count": 2930,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 355
+        },
+        "url": "",
+        "username": "rainyuovo07",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

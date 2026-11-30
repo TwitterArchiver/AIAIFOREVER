@@ -1,0 +1,443 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2124498000412373253",
+    "created_at": "2026-11-22T13:39:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T14:39:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124498000412373253"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2114618678717415424",
+          "start": 3,
+          "username": "ayanamiloveea"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/UO4jRj",
+          "end": 139,
+          "start": 120,
+          "url": "https://t.co/UO4jRj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124498000412373253",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 56
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123441587334344720",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ayanamiloveea: 【转抽】fys2t小提琴曲（pr80+ym+其他解离剂混合物）\n=电子苹果 寻找同类互关\n二游孝月孝粥中\nod/cosplay/bjd/jiraikei\n其他属性见p2\n11.21开奖 需要🫙🐷💖转帖 https://t.co/UO4jRj…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123441573379919872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EqbUAAIy90.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1554,
+        "media_key": "3_2123441573375733760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbcAACeEw.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1918,
+        "media_key": "3_2123441573329567744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EebAAARwlb.jpg",
+        "width": 1182
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123441573375737856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbgAASyaQ.jpg",
+        "width": 1542
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2124498000412373253",
+        "created_at": "2026-11-22T13:39:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:39:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124498000412373253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2114618678717415424",
+              "start": 3,
+              "username": "ayanamiloveea"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/UO4jRj",
+              "end": 139,
+              "start": 120,
+              "url": "https://t.co/UO4jRj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124498000412373253",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 56
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123441587334344720",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ayanamiloveea: 【转抽】fys2t小提琴曲（pr80+ym+其他解离剂混合物）\n=电子苹果 寻找同类互关\n二游孝月孝粥中\nod/cosplay/bjd/jiraikei\n其他属性见p2\n11.21开奖 需要🫙🐷💖转帖 https://t.co/UO4jRj…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123441573379919872",
+            "3_2123441573375733760",
+            "3_2123441573329567744",
+            "3_2123441573375737856"
+          ]
+        },
+        "author_id": "2114618678717415424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123441587334344720",
+        "created_at": "2026-11-19T15:41:40.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123441587334344720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/1",
+              "media_key": "3_2123441573379919872",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/2",
+              "media_key": "3_2123441573375733760",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/3",
+              "media_key": "3_2123441573329567744",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/4",
+              "media_key": "3_2123441573375737856",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123441587334344720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123441573379919872"
+          },
+          {
+            "media_key": "3_2123441573375733760"
+          },
+          {
+            "media_key": "3_2123441573329567744"
+          },
+          {
+            "media_key": "3_2123441573375737856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3206,
+          "like_count": 81,
+          "quote_count": 0,
+          "reply_count": 51,
+          "retweet_count": 56
+        },
+        "reply_settings": "everyone",
+        "text": "【转抽】fys2t小提琴曲（pr80+ym+其他解离剂混合物）\n=电子苹果 寻找同类互关\n二游孝月孝粥中\nod/cosplay/bjd/jiraikei\n其他属性见p2\n11.21开奖 需要🫙🐷💖转帖 https://t.co/UO4jRjcdv0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124498000412373253",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 565,
+          "following_count": 471,
+          "like_count": 12518,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 2887
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-26T07:23:31.000Z",
+        "description": "像暗杀似的绕到背后突然拥抱你",
+        "id": "2114618678717415424",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2124491849356448190",
+        "name": "Electric Ringo",
+        "pinned_tweet_id": "2123441587334344720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114618678717415424/1793633468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114619061711900672/wyg8JWsa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 141,
+          "following_count": 88,
+          "like_count": 44,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 80
+        },
+        "url": "",
+        "username": "ayanamiloveea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2113290139023847496",
+    "created_at": "2026-10-22T15:23:26.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:23:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113290139023847496"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/02923MIKAfn6d/…",
+          "end": 120,
+          "expanded_url": "https://twitter.com/02923MIKAfn6d/status/2112899203852615811",
+          "start": 97,
+          "url": "https://t.co/agM8qTz69u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113290139023847496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112899203852615811",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这就是一个随机宅舞，，，来玩的大部分都是普通素人，也没有表演性质，先不提你拍摄别人有没有经过同意，把人家陌生女孩子叫做坦克发到外网上进行人生攻击是想证明你有多没素质吗，评论区的恶臭南给我看吐了 https://t.co/agM8qTz69u"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15033,
+        "height": 1280,
+        "media_key": "13_2112841198792769536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112841198792769536/img/W8zPzeDdUKmJF4pQ.jpg",
+        "public_metrics": {
+          "view_count": 234930
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112841198792769536/vid/avc1/320x568/4Yd2fgh4Vo3JoSNg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112841198792769536/vid/avc1/480x852/DQZdO2VnaMCDM8Ev.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112841198792769536/vid/avc1/720x1280/A7QUd16wPlzYWC3C.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112841198792769536/pl/uFshzo4kw_sGACt-.m3u8?v=3c8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2113290139023847496",
+        "created_at": "2026-10-22T15:23:26.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:23:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113290139023847496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/02923MIKAfn6d/…",
+              "end": 120,
+              "expanded_url": "https://twitter.com/02923MIKAfn6d/status/2112899203852615811",
+              "start": 97,
+              "url": "https://t.co/agM8qTz69u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113290139023847496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112899203852615811",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这就是一个随机宅舞，，，来玩的大部分都是普通素人，也没有表演性质，先不提你拍摄别人有没有经过同意，把人家陌生女孩子叫做坦克发到外网上进行人生攻击是想证明你有多没素质吗，评论区的恶臭南给我看吐了 https://t.co/agM8qTz69u"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112841198792769536"
+          ]
+        },
+        "author_id": "2056279190278955008",
+        "conversation_id": "2112899203852615811",
+        "created_at": "2026-10-21T13:30:00.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112899203852615811"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/poBdiPUT0e",
+              "end": 40,
+              "expanded_url": "https://x.com/02923MIKAfn6d/status/2112899203852615811/video/1",
+              "media_key": "13_2112841198792769536",
+              "start": 17,
+              "url": "https://t.co/poBdiPUT0e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112899203852615811",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112841198792769536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 500,
+          "impression_count": 360940,
+          "like_count": 1964,
+          "quote_count": 9,
+          "reply_count": 422,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "虎式坦克就这样丝滑的开出来了？！ https://t.co/poBdiPUT0e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113290139023847496",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 478,
+          "following_count": 431,
+          "like_count": 11697,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 2619
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-18T07:42:56.000Z",
+        "description": "吃瓜 | 夜猫子 | 偶尔总结互联网的离谱事\n白天工作，晚上看网红翻车\n不困，但只在晚上活跃。顺便吃瓜",
+        "id": "2056279190278955008",
+        "is_identity_verified": true,
+        "location": "Moscow, Russia",
+        "most_recent_tweet_id": "2113276689971302872",
+        "name": "MIKA不困",
+        "pinned_tweet_id": "2112899203852615811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056279190278955008/1791447098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108108040964907008/1YBCAqB4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3070,
+          "following_count": 2958,
+          "like_count": 1368,
+          "listed_count": 3,
+          "media_count": 258,
+          "tweet_count": 1722
+        },
+        "url": "",
+        "username": "02923MIKAfn6d",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

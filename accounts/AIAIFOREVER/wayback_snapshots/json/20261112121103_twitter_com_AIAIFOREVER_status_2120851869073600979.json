@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120851869073600979",
+    "created_at": "2026-11-12T12:11:03.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T13:11:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120851869073600979"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/odvah9/status/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/odvah9/status/2120584941654495367",
+          "start": 9,
+          "url": "https://t.co/rLxrXj7jOK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120851869073600979",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120584941654495367",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "太幽默了我不行了 https://t.co/rLxrXj7jOK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1770,
+        "media_key": "3_2120584907709952000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3UvPwbMAAZjut.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1526,
+        "media_key": "3_2120584916429852672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3UvwPaUAAVNxi.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1612,
+        "media_key": "3_2120584923811811328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3UwLvaEAAWVxt.jpg",
+        "width": 1078
+      },
+      {
+        "height": 2252,
+        "media_key": "3_2120584933752360960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3Uwwxa0AABF_T.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120851869073600979",
+        "created_at": "2026-11-12T12:11:03.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:11:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120851869073600979"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/odvah9/status/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/odvah9/status/2120584941654495367",
+              "start": 9,
+              "url": "https://t.co/rLxrXj7jOK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120851869073600979",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120584941654495367",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "太幽默了我不行了 https://t.co/rLxrXj7jOK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120584907709952000",
+            "3_2120584916429852672",
+            "3_2120584923811811328",
+            "3_2120584933752360960"
+          ]
+        },
+        "author_id": "2057878273687007232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120584941654495367",
+        "created_at": "2026-11-11T18:30:23.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:30:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120584941654495367"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1Jv568pC36",
+              "end": 124,
+              "expanded_url": "https://x.com/odvah9/status/2120584941654495367/photo/1",
+              "media_key": "3_2120584907709952000",
+              "start": 101,
+              "url": "https://t.co/1Jv568pC36"
+            },
+            {
+              "display_url": "pic.x.com/1Jv568pC36",
+              "end": 124,
+              "expanded_url": "https://x.com/odvah9/status/2120584941654495367/photo/1",
+              "media_key": "3_2120584916429852672",
+              "start": 101,
+              "url": "https://t.co/1Jv568pC36"
+            },
+            {
+              "display_url": "pic.x.com/1Jv568pC36",
+              "end": 124,
+              "expanded_url": "https://x.com/odvah9/status/2120584941654495367/photo/1",
+              "media_key": "3_2120584923811811328",
+              "start": 101,
+              "url": "https://t.co/1Jv568pC36"
+            },
+            {
+              "display_url": "pic.x.com/1Jv568pC36",
+              "end": 124,
+              "expanded_url": "https://x.com/odvah9/status/2120584941654495367/photo/1",
+              "media_key": "3_2120584933752360960",
+              "start": 101,
+              "url": "https://t.co/1Jv568pC36"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120584941654495367",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120584907709952000"
+          },
+          {
+            "media_key": "3_2120584916429852672"
+          },
+          {
+            "media_key": "3_2120584923811811328"
+          },
+          {
+            "media_key": "3_2120584933752360960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 45,
+          "impression_count": 64858,
+          "like_count": 941,
+          "quote_count": 5,
+          "reply_count": 45,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "有人好心给鲸鱼娘画二创，可能是想缓和一下怎么样的，本质是好心，惨遭jyn粉丝喂AI。\n我认为不该嘲笑画师，但这个时候认不清现实是有点奇怪，总之小画师们集体避雷这个形象吧…（资料收集于微博博主，仅转载） https://t.co/1Jv568pC36"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120851869073600979",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 466,
+          "like_count": 12347,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2793
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-22T17:37:08.000Z",
+        "description": "我放弃了这号已经变成鱼wc了\nintp",
+        "id": "2057878273687007232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120847846329205003",
+        "name": "shuang",
+        "pinned_tweet_id": "2120630108570697812",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057878273687007232/1794064158",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120397479439110144/rH3L_X82_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 23,
+          "like_count": 3443,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 248
+        },
+        "url": "",
+        "username": "odvah9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

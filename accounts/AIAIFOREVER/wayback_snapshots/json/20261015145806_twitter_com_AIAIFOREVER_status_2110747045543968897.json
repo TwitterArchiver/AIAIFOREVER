@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2110747045543968897",
+    "created_at": "2026-10-15T14:58:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T15:58:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110747045543968897"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1123385386363969536",
+          "start": 3,
+          "username": "yozuha15"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110747045543968897",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110587246596538506",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yozuha15: 从小被我妈之类的家里人根深蒂固灌输的一个观念是“不要被人看不起”，穿衣服不是要穿自己喜欢的而是要“穿出去不被人看不起的”，就算不是高考就算这次考试的科目高考都不考也必须要成绩漂亮因为不好看会被人“看不起”，你和别人玩要看你和别人学历收入是不是差不多的…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2110747045543968897",
+        "created_at": "2026-10-15T14:58:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:58:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110747045543968897"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1123385386363969536",
+              "start": 3,
+              "username": "yozuha15"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110747045543968897",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110587246596538506",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yozuha15: 从小被我妈之类的家里人根深蒂固灌输的一个观念是“不要被人看不起”，穿衣服不是要穿自己喜欢的而是要“穿出去不被人看不起的”，就算不是高考就算这次考试的科目高考都不考也必须要成绩漂亮因为不好看会被人“看不起”，你和别人玩要看你和别人学历收入是不是差不多的…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1123385386363969536",
+        "conversation_id": "2110587246596538506",
+        "created_at": "2026-10-15T04:23:07.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:16:40.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110585624810140004",
+          "2110587246596538506"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110587246596538506",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "从小被我妈之类的家里人根深蒂固灌输的一个观念是“不要被人看不起”，穿衣服不是要穿自己喜欢的而是要“穿出去不被人看不起的”，就算不是高考就算这次考试的科目高考都不考也必须要成绩漂亮因为不好看会被人“看不起”，你和别人玩要看你和别人学历收入是不是差不多的不然会被人“看不起”……听起来好像不会有什么很严重的影响，甚至可能还有好的影响，感觉会被激励着“想变强”，但其实就是很傻逼，这种“我不变得厉害就不会被爱”和网上那种“到底有多漂亮才会被爱”有何差别，，，真的和人深入接触才知道，真正在乎你的人根本不看这些，就算你弱弱的菜菜的脆弱的也喜欢你，而会因为这些看不起你的，又有什么接触的必要，唉老中人真的一辈子怕被人看不起一辈子为了面子活着"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1662,
+          "like_count": 18,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "从小被我妈之类的家里人根深蒂固灌输的一个观念是“不要被人看不起”，穿衣服不是要穿自己喜欢的而是要“穿出去不被人看不起的”，就算不是高考就算这次考试的科目高考都不考也必须要成绩漂亮因为不好看会被人“看不起”，你和别人玩要看你和别人学历收入是不是差不多的不然会被人“看不起”……听起来好像不会"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110747045543968897",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 481,
+          "following_count": 435,
+          "like_count": 11348,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2539
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-01T00:35:22.000Z",
+        "description": "=鱼子酱   水豚转发bot，本体是水豚‖虎鲸性恋月性恋三文鱼性恋‖真的不会写代码‖不懂二次元的美妙的人永别了",
+        "id": "1123385386363969536",
+        "is_identity_verified": false,
+        "location": "外太空✨",
+        "most_recent_tweet_id": "2110625066740498595",
+        "name": "讴歌终结之物",
+        "pinned_tweet_id": "2063606076680110262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1123385386363969536/1657708112",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109118260780421121/5_zLWb0O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3092,
+          "following_count": 1650,
+          "like_count": 10874,
+          "listed_count": 10,
+          "media_count": 1690,
+          "tweet_count": 17137
+        },
+        "url": "",
+        "username": "yozuha15",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2113290139023847496",
+    "created_at": "2026-10-22T22:59:55.000Z",
+    "display_text_range": [
+      12,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T23:59:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113405016409350641"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2048039135588515840",
+          "start": 0,
+          "username": "taiwomanle"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113405016409350641",
+    "in_reply_to_user_id": "2048039135588515840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113359491924422794",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@taiwomanle 首先这是偷拍，她不是自愿出现在互联网上的，其次已经不是指出她有点胖的程度了，完全是人身攻击和嘲笑"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2113290139023847496",
+        "created_at": "2026-10-22T22:59:55.000Z",
+        "display_text_range": [
+          12,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T23:59:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113405016409350641"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2048039135588515840",
+              "start": 0,
+              "username": "taiwomanle"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113405016409350641",
+        "in_reply_to_user_id": "2048039135588515840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113359491924422794",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@taiwomanle 首先这是偷拍，她不是自愿出现在互联网上的，其次已经不是指出她有点胖的程度了，完全是人身攻击和嘲笑"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048039135588515840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2113290139023847496",
+        "created_at": "2026-10-22T19:59:01.000Z",
+        "display_text_range": [
+          13,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T20:59:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113359491924422794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113359491924422794",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 534,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113290139023847496",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER 谎言不会伤人，真相才是快刀，没有对着一个明显不健康身材的人还要装瞎子夸你很健康正常的义务😁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113405016409350641",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 482,
+          "following_count": 430,
+          "like_count": 11693,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 2622
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T13:59:20.000Z",
+        "description": "",
+        "id": "2048039135588515840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113365830843117976",
+        "name": "$i$",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063560318329221120/rURViWd3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404,
+          "following_count": 36,
+          "like_count": 10393,
+          "listed_count": 3,
+          "media_count": 158,
+          "tweet_count": 3643
+        },
+        "url": "",
+        "username": "taiwomanle",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

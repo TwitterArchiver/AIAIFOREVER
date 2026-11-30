@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120197801053471050",
+    "created_at": "2026-11-10T16:52:01.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T17:52:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120197801053471050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1938921175918485504",
+          "start": 3,
+          "username": "DUBIANCHEOVO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120197801053471050",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 78
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120062948311990454",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DUBIANCHEOVO: 健身真的是一场良性循环。\n\n你开始只想干净饮食，戒糖戒奶。低糖让你显年轻，低油低盐让皮肤透亮细腻，体脂降了，轮廓立体起来，颜值提升，你变得更自信。\n接着你知道熬夜耗代谢，便早睡早起，加上坚持运动，身体越来越好。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120197801053471050",
+        "created_at": "2026-11-10T16:52:01.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T17:52:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120197801053471050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1938921175918485504",
+              "start": 3,
+              "username": "DUBIANCHEOVO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120197801053471050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 78
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120062948311990454",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DUBIANCHEOVO: 健身真的是一场良性循环。\n\n你开始只想干净饮食，戒糖戒奶。低糖让你显年轻，低油低盐让皮肤透亮细腻，体脂降了，轮廓立体起来，颜值提升，你变得更自信。\n接着你知道熬夜耗代谢，便早睡早起，加上坚持运动，身体越来越好。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1938921175918485504",
+        "conversation_id": "2120062948311990454",
+        "created_at": "2026-11-10T07:56:10.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T08:56:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120062948311990454"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120062948311990454",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "健身真的是一场良性循环。\n\n你开始只想干净饮食，戒糖戒奶。低糖让你显年轻，低油低盐让皮肤透亮细腻，体脂降了，轮廓立体起来，颜值提升，你变得更自信。\n接着你知道熬夜耗代谢，便早睡早起，加上坚持运动，身体越来越好。\n\n小有成就后，你开始珍惜自己，拒绝无效社交，发现独处也没那么难，学会自我和解。瓶颈期想放弃的那一刻，你告诉自己坚持不易，于是学会降低期待，只做正确的事。\n\n到最后，颜值和身材反而成了附属品。你收获的是一个健康自信、意志坚定、情绪稳定的自己。这就是健身的良性循环，一环扣一环，把你推向更好的地方。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 153,
+          "impression_count": 26585,
+          "like_count": 837,
+          "quote_count": 6,
+          "reply_count": 25,
+          "retweet_count": 78
+        },
+        "reply_settings": "everyone",
+        "text": "健身真的是一场良性循环。\n\n你开始只想干净饮食，戒糖戒奶。低糖让你显年轻，低油低盐让皮肤透亮细腻，体脂降了，轮廓立体起来，颜值提升，你变得更自信。\n接着你知道熬夜耗代谢，便早睡早起，加上坚持运动，身体越来越好。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120197801053471050",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 462,
+          "like_count": 12334,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2781
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-28T11:23:38.000Z",
+        "description": "05艺术生 crypto  现象分析 深度思考 润学",
+        "id": "1938921175918485504",
+        "is_identity_verified": false,
+        "location": "Norway",
+        "most_recent_tweet_id": "2120195092757803296",
+        "name": "我需要一张绿卡",
+        "pinned_tweet_id": "2111730272811262042",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938921175918485504/1776778645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938921272978624512/kd5q0-B6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11162,
+          "following_count": 841,
+          "like_count": 4223,
+          "listed_count": 14,
+          "media_count": 313,
+          "tweet_count": 4912
+        },
+        "url": "",
+        "username": "DUBIANCHEOVO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

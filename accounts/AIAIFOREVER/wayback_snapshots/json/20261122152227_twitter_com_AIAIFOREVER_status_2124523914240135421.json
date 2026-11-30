@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2124523914240135421",
+    "created_at": "2026-11-22T15:22:27.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T16:22:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124523914240135421"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1759076490061426688",
+          "start": 3,
+          "username": "ScarletC33832"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124523914240135421",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124360921674092806",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ScarletC33832: 我真的好讨厌男大啊 性缩力拉满\n男大在我心中的经典画面就是几个黑色羽绒服凑在一起一夺一夺的 又呆又愣 不知道要做什么 口若悬河的只有英雄联盟"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2124523914240135421",
+        "created_at": "2026-11-22T15:22:27.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:22:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124523914240135421"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1759076490061426688",
+              "start": 3,
+              "username": "ScarletC33832"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124523914240135421",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124360921674092806",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ScarletC33832: 我真的好讨厌男大啊 性缩力拉满\n男大在我心中的经典画面就是几个黑色羽绒服凑在一起一夺一夺的 又呆又愣 不知道要做什么 口若悬河的只有英雄联盟"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1759076490061426688",
+        "conversation_id": "2124360921674092806",
+        "created_at": "2026-11-22T04:34:47.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:34:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124360921674092806"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124360921674092806",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 42841,
+          "like_count": 514,
+          "quote_count": 8,
+          "reply_count": 77,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "我真的好讨厌男大啊 性缩力拉满\n男大在我心中的经典画面就是几个黑色羽绒服凑在一起一夺一夺的 又呆又愣 不知道要做什么 口若悬河的只有英雄联盟"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124523914240135421",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 568,
+          "following_count": 470,
+          "like_count": 12534,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 2897
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-18T04:45:26.000Z",
+        "description": "命运的齿轮从未停止转动",
+        "id": "1759076490061426688",
+        "is_identity_verified": false,
+        "location": "you've raised my standard",
+        "most_recent_tweet_id": "2124479084298436714",
+        "name": "蓝宝石",
+        "pinned_tweet_id": "2118337635508986272",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1759076490061426688/1784332853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946834279574773760/_6-s-grk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1230,
+          "following_count": 800,
+          "like_count": 13896,
+          "listed_count": 1,
+          "media_count": 853,
+          "tweet_count": 5677
+        },
+        "url": "",
+        "username": "ScarletC33832",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

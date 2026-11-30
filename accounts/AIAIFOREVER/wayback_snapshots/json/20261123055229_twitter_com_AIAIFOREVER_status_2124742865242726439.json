@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124741641852375040",
+        "3_2124741673703841792"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2124742865242726439",
+    "created_at": "2026-11-23T05:52:29.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T06:52:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124742865242726439"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 16,
+          "tag": "アーモンドアイ"
+        },
+        {
+          "end": 29,
+          "start": 25,
+          "tag": "赛马娘"
+        },
+        {
+          "end": 38,
+          "start": 30,
+          "tag": "cosplay"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hYa5B2yTDF",
+          "end": 62,
+          "expanded_url": "https://x.com/AIAIFOREVER/status/2124742865242726439/photo/1",
+          "media_key": "3_2124741641852375040",
+          "start": 39,
+          "url": "https://t.co/hYa5B2yTDF"
+        },
+        {
+          "display_url": "pic.x.com/hYa5B2yTDF",
+          "end": 62,
+          "expanded_url": "https://x.com/AIAIFOREVER/status/2124742865242726439/photo/2",
+          "media_key": "3_2124741673703841792",
+          "start": 39,
+          "url": "https://t.co/hYa5B2yTDF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124742865242726439",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124741641852375040"
+      },
+      {
+        "media_key": "3_2124741673703841792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "最後まで、最強女王は最強でした\n#アーモンドアイ #赛马娘 #cosplay https://t.co/hYa5B2yTDF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2560,
+        "media_key": "3_2124741641852375040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyZRBIXUAA7Pd-.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2124741673703841792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyZS3yWIAAKNVx.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124741641852375040",
+            "3_2124741673703841792"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2124742865242726439",
+        "created_at": "2026-11-23T05:52:29.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T06:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124742865242726439"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 16,
+              "tag": "アーモンドアイ"
+            },
+            {
+              "end": 29,
+              "start": 25,
+              "tag": "赛马娘"
+            },
+            {
+              "end": 38,
+              "start": 30,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hYa5B2yTDF",
+              "end": 62,
+              "expanded_url": "https://x.com/AIAIFOREVER/status/2124742865242726439/photo/1",
+              "media_key": "3_2124741641852375040",
+              "start": 39,
+              "url": "https://t.co/hYa5B2yTDF"
+            },
+            {
+              "display_url": "pic.x.com/hYa5B2yTDF",
+              "end": 62,
+              "expanded_url": "https://x.com/AIAIFOREVER/status/2124742865242726439/photo/2",
+              "media_key": "3_2124741673703841792",
+              "start": 39,
+              "url": "https://t.co/hYa5B2yTDF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124742865242726439",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124741641852375040"
+          },
+          {
+            "media_key": "3_2124741673703841792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最後まで、最強女王は最強でした\n#アーモンドアイ #赛马娘 #cosplay https://t.co/hYa5B2yTDF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124742865242726439",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 574,
+          "following_count": 470,
+          "like_count": 12755,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 2922
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

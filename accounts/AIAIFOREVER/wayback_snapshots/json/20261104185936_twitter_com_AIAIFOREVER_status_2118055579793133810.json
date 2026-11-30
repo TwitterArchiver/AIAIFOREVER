@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2118055579793133810",
+    "created_at": "2026-11-04T18:59:36.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T19:59:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118055579793133810"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yuyuysama/stat…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/yuyuysama/status/2117986933477658779",
+          "start": 35,
+          "url": "https://t.co/iStU98piTY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118055579793133810",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117986933477658779",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你们都好有钱。。我想到我出去旅游的时候一家四口人挤一个小房间我就想哭 https://t.co/iStU98piTY"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2118055579793133810",
+        "created_at": "2026-11-04T18:59:36.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T19:59:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118055579793133810"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuyuysama/stat…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/yuyuysama/status/2117986933477658779",
+              "start": 35,
+              "url": "https://t.co/iStU98piTY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118055579793133810",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117986933477658779",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们都好有钱。。我想到我出去旅游的时候一家四口人挤一个小房间我就想哭 https://t.co/iStU98piTY"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1850374828764831744",
+        "conversation_id": "2117986933477658779",
+        "created_at": "2026-11-04T14:26:49.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:26:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117986933477658779"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117986933477658779",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 18235,
+          "like_count": 187,
+          "quote_count": 2,
+          "reply_count": 36,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么都住叫的上名字的连锁酒店啊。我出门向来便宜能住人就行了。顶天了住如家。原来你们都这么有钱。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118055579793133810",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 493,
+          "following_count": 446,
+          "like_count": 12158,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2706
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-27T03:12:03.000Z",
+        "description": "可以叫我小游！ 不约不聊骚不kp 05 大三 我讨厌的能是什么好人！讨厌我的肯定也坏的不轻！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuyusama",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuyusama",
+                "start": 0,
+                "url": "https://t.co/776gW9kA2x"
+              }
+            ]
+          }
+        },
+        "id": "1850374828764831744",
+        "is_identity_verified": false,
+        "location": "喵喵喵",
+        "most_recent_tweet_id": "2118051672895459664",
+        "name": "梨花游",
+        "pinned_tweet_id": "2056706018604700064",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1850374828764831744/1779639072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055716562485886976/xfka1xKH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2280,
+          "following_count": 212,
+          "like_count": 33468,
+          "listed_count": 4,
+          "media_count": 176,
+          "tweet_count": 4356
+        },
+        "url": "https://t.co/776gW9kA2x",
+        "username": "yuyuysama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

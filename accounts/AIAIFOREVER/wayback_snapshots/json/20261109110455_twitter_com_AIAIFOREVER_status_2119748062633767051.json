@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2119660805633564784",
+    "created_at": "2026-11-09T11:04:55.000Z",
+    "display_text_range": [
+      14,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T12:04:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119748062633767051"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1303801978624118784",
+          "start": 0,
+          "username": "ChaNgeMiNd67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119748062633767051",
+    "in_reply_to_user_id": "1303801978624118784",
+    "lang": "ml",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119716498424144382",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChaNgeMiNd67 ദ്ദി◝ ⩊ ◜.ᐟ"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2119716498424144382].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2119716498424144382",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2119716498424144382"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2119660805633564784",
+        "created_at": "2026-11-09T11:04:55.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:04:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119748062633767051"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1303801978624118784",
+              "start": 0,
+              "username": "ChaNgeMiNd67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119748062633767051",
+        "in_reply_to_user_id": "1303801978624118784",
+        "lang": "ml",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119716498424144382",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChaNgeMiNd67 ദ്ദി◝ ⩊ ◜.ᐟ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119748062633767051",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 526,
+          "following_count": 449,
+          "like_count": 12289,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 2764
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-09T21:06:41.000Z",
+        "description": "任花自飘零水自流\n血仆：@chuF6yuanmen",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 12,
+                "username": "chuF6yuanmen"
+              }
+            ]
+          }
+        },
+        "id": "1303801978624118784",
+        "is_identity_verified": false,
+        "location": "地府",
+        "most_recent_tweet_id": "2119717945089876089",
+        "name": "帶狀皰疹患者",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303801978624118784/1780199859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119614657711521792/8h2pPOpB_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 22,
+          "like_count": 237,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 2007
+        },
+        "url": "",
+        "username": "ChaNgeMiNd67",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

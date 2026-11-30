@@ -1,0 +1,547 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10041302998",
+          "name": "ラブライブ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2122004872065380710",
+    "created_at": "2026-11-15T16:32:41.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T17:32:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122004872065380710"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/t_chiemi1006/s…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/t_chiemi1006/status/2121942450226835798",
+          "start": 12,
+          "url": "https://t.co/m0gYVt5g3M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122004872065380710",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121942450226835798",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "虹学会的大家一直在一起 https://t.co/m0gYVt5g3M"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2121942441997762562",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKnaJEaAAIZv4k.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1108,
+        "media_key": "3_2121942442027208704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKnaJLbUAA_AHX.jpg",
+        "width": 1477
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2121942441980993536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKnaJAaIAAHv8o.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10041302998",
+              "name": "ラブライブ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2122004872065380710",
+        "created_at": "2026-11-15T16:32:41.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T17:32:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122004872065380710"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/t_chiemi1006/s…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/t_chiemi1006/status/2121942450226835798",
+              "start": 12,
+              "url": "https://t.co/m0gYVt5g3M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122004872065380710",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121942450226835798",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "虹学会的大家一直在一起 https://t.co/m0gYVt5g3M"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121942441997762562",
+            "3_2121942442027208704",
+            "3_2121942441980993536"
+          ]
+        },
+        "author_id": "1176845285059747842",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10041302998",
+              "name": "ラブライブ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2121942450226835798",
+        "created_at": "2026-11-15T12:24:38.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:24:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121942450226835798"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bGzNJKXwvl",
+              "end": 126,
+              "expanded_url": "https://x.com/t_chiemi1006/status/2121942450226835798/photo/1",
+              "media_key": "3_2121942441997762562",
+              "start": 103,
+              "url": "https://t.co/bGzNJKXwvl"
+            },
+            {
+              "display_url": "pic.x.com/bGzNJKXwvl",
+              "end": 126,
+              "expanded_url": "https://x.com/t_chiemi1006/status/2121942450226835798/photo/2",
+              "media_key": "3_2121942442027208704",
+              "start": 103,
+              "url": "https://t.co/bGzNJKXwvl"
+            },
+            {
+              "display_url": "pic.x.com/bGzNJKXwvl",
+              "end": 126,
+              "expanded_url": "https://x.com/t_chiemi1006/status/2121942450226835798/photo/3",
+              "media_key": "3_2121942441980993536",
+              "start": 103,
+              "url": "https://t.co/bGzNJKXwvl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121942450226835798",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121942441997762562"
+          },
+          {
+            "media_key": "3_2121942442027208704"
+          },
+          {
+            "media_key": "3_2121942441980993536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 344,
+                "start": 335,
+                "tag": "lovelive"
+              },
+              {
+                "end": 359,
+                "start": 345,
+                "tag": "ラブライブフェス_Day1"
+              },
+              {
+                "end": 374,
+                "start": 360,
+                "tag": "ラブライブフェス_Day2"
+              }
+            ]
+          },
+          "text": "ラブライブ！フェス、２日間の公演が無事終了いたしました…！🍓\n15周年、本当におめでとうございます🎉\n全シリーズのスクールアイドル全員がキラキラに輝いていて、あなたもとっても楽しそうな顔をしてたよ！！✨✨\n\n尊敬する先輩、頼もしい後輩のみなさんと一緒にステージに立てて、本当に幸せでした💕\nラブライブ！シリーズの一員になれて、心からよかったと思える瞬間がまたひとつ増えました。\nたくさんの大好きがひとつになった、本当に特別な時間だったと思います！\n\nこれからも璃奈ちゃんと一緒に、たくさんのときめきと笑顔を届けていけますように！🌈\n\n最高の景色を一緒に作ってくれた皆さん、本当にありがとうございました！！💕\n\n虹ヶ咲学園スクールアイドル同好会\n天王寺璃奈役 田中ちえ美\n#lovelive\n#ラブライブフェス_Day1\n#ラブライブフェス_Day2"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 219,
+          "impression_count": 43893,
+          "like_count": 5225,
+          "quote_count": 19,
+          "reply_count": 81,
+          "retweet_count": 1539
+        },
+        "reply_settings": "everyone",
+        "text": "ラブライブ！フェス、２日間の公演が無事終了いたしました…！🍓\n15周年、本当におめでとうございます🎉\n全シリーズのスクールアイドル全員がキラキラに輝いていて、あなたもとっても楽しそうな顔をしてたよ！！✨✨ https://t.co/bGzNJKXwvl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122004872065380710",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 561,
+          "following_count": 466,
+          "like_count": 12451,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2820
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-25T13:06:09.000Z",
+        "description": "ステイラック所属田中ちえ美です。 マイペースに呟きます。ブログ→https://t.co/ziEWVaaTqp インスタ→ https://t.co/AbHUAjA6s6",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ameblo.jp/tanaka-chiemi0…",
+                "end": 55,
+                "expanded_url": "https://ameblo.jp/tanaka-chiemi06/",
+                "start": 32,
+                "url": "https://t.co/ziEWVaaTqp"
+              },
+              {
+                "display_url": "instagram.com/chiemi._.tanak…",
+                "end": 85,
+                "expanded_url": "https://instagram.com/chiemi._.tanaka?igshid=OGQ5ZDc2ODk2ZA==",
+                "start": 62,
+                "url": "https://t.co/AbHUAjA6s6"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "stay-luck.com/talent/tanaka-…",
+                "end": 23,
+                "expanded_url": "https://stay-luck.com/talent/tanaka-chiemi/",
+                "start": 0,
+                "url": "https://t.co/cGw0i56MC3"
+              }
+            ]
+          }
+        },
+        "id": "1176845285059747842",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121995018810651027",
+        "name": "田中ちえ美",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1176845285059747842/1683713698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054152650539843584/qZI0GXtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143515,
+          "following_count": 413,
+          "like_count": 1561,
+          "listed_count": 4235,
+          "media_count": 1181,
+          "tweet_count": 9751
+        },
+        "url": "https://t.co/cGw0i56MC3",
+        "username": "t_chiemi1006",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

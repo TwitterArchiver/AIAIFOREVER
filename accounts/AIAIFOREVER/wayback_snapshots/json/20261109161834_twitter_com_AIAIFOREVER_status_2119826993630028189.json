@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2119645170681380953",
+    "created_at": "2026-11-09T16:18:34.000Z",
+    "display_text_range": [
+      14,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T17:18:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119826993630028189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2089108646345007104",
+          "start": 0,
+          "username": "ciinnomoroll"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119826993630028189",
+    "in_reply_to_user_id": "2089108646345007104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119645170681380953",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ciinnomoroll 我当时特别特别喜欢她，给她投了好多票"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2119645170681380953",
+        "created_at": "2026-11-09T16:18:34.000Z",
+        "display_text_range": [
+          14,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:18:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119826993630028189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2089108646345007104",
+              "start": 0,
+              "username": "ciinnomoroll"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119826993630028189",
+        "in_reply_to_user_id": "2089108646345007104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119645170681380953",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ciinnomoroll 我当时特别特别喜欢她，给她投了好多票"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089108646345007104",
+        "conversation_id": "2119645170681380953",
+        "created_at": "2026-11-09T04:16:04.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T05:16:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119645170681380953"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119645170681380953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5589,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "话说有叉蜜们知道金子涵吗 青你2的时候我真的特别喜欢她 她以前真的特别漂亮素人时期就美的很惊艳 结果参加完比赛团糊了人也疯了 每隔几个月刷到她 就是比之前更差的状态 她是第一个让我亲眼看到好端端的人慢慢疯了是什么感觉 精神病和其他重疾本质上没什么区别 都是好端端的人一点一点枯萎凋零的感觉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119826993630028189",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 534,
+          "following_count": 458,
+          "like_count": 12317,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2771
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T21:59:14.000Z",
+        "description": "全宇宙op卤鸡层层\n世界在坍塌 杆墩在相爱\n这里是我的吐黑泥和废话基地\n间歇性刷屏 慎关",
+        "id": "2089108646345007104",
+        "is_identity_verified": false,
+        "location": "Washington, DC",
+        "most_recent_tweet_id": "2119694793987031525",
+        "name": "ᰔᩚ/•᷅•᷄\\୭_",
+        "pinned_tweet_id": "2104221492657717373",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089108646345007104/1786919408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089117214481743873/k7_zGQ45_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 111,
+          "like_count": 597,
+          "listed_count": 0,
+          "media_count": 161,
+          "tweet_count": 1316
+        },
+        "url": "",
+        "username": "ciinnomoroll",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

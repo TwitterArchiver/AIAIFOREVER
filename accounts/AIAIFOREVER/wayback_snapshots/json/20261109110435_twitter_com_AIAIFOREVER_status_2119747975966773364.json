@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2119660805633564784",
+    "created_at": "2026-11-09T11:04:35.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T12:04:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119747975966773364"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1729362484195393536",
+          "start": 0,
+          "username": "potato413561"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119747975966773364",
+    "in_reply_to_user_id": "1729362484195393536",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119735829115682856",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@potato413561 老婆，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2119660805633564784",
+        "created_at": "2026-11-09T11:04:35.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:04:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119747975966773364"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1729362484195393536",
+              "start": 0,
+              "username": "potato413561"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119747975966773364",
+        "in_reply_to_user_id": "1729362484195393536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119735829115682856",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@potato413561 老婆，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729362484195393536",
+        "conversation_id": "2119660805633564784",
+        "created_at": "2026-11-09T10:16:19.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:16:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119735829115682856"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119735829115682856",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119660805633564784",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER 老婆"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119747975966773364",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 526,
+          "following_count": 449,
+          "like_count": 12288,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 2762
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T04:52:15.000Z",
+        "description": "互关们我复活了ovo/05/双鱼/oder/💊6年/sns重度依赖/喜欢善良的人类/查成分互关/几乎不od了…这个号成分很复杂\n小号@ovopotatoovo （防丢🚬",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 66,
+                "username": "ovopotatoovo"
+              }
+            ]
+          }
+        },
+        "id": "1729362484195393536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119737723405861223",
+        "name": "土豆在我的血液里流淌",
+        "pinned_tweet_id": "2071255929379828036",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729362484195393536/1786692024",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119736089015717889/cWaAq7UO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 630,
+          "following_count": 272,
+          "like_count": 771,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 476
+        },
+        "url": "",
+        "username": "potato413561",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

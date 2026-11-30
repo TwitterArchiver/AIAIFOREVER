@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2124769583966154792",
+    "created_at": "2026-11-24T18:00:43.000Z",
+    "display_text_range": [
+      15,
+      164
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T19:00:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125288518285210106"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2047449769954643968",
+          "start": 0,
+          "username": "IanTsai322555"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125288518285210106",
+    "in_reply_to_user_id": "2047449769954643968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125284493808529521",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IanTsai322555 我不觉得是堕落吧，，再怎么样他只是天天打炮抽抽烟，被鸡娃鸡到毕业belike，对于Elaine，我的想法是他内心深处需要这么一个目标，然后这个目标具体是什么不重要，Elaine年轻漂亮还能让父母满意他就这么去做了，抢婚他确实完全小头发力冲动了，但如果和那个海王结婚结果更差了，所以阴差阳错干了件好事"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2124769583966154792",
+        "created_at": "2026-11-24T18:00:43.000Z",
+        "display_text_range": [
+          15,
+          164
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:00:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125288518285210106"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2047449769954643968",
+              "start": 0,
+              "username": "IanTsai322555"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125288518285210106",
+        "in_reply_to_user_id": "2047449769954643968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125284493808529521",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IanTsai322555 我不觉得是堕落吧，，再怎么样他只是天天打炮抽抽烟，被鸡娃鸡到毕业belike，对于Elaine，我的想法是他内心深处需要这么一个目标，然后这个目标具体是什么不重要，Elaine年轻漂亮还能让父母满意他就这么去做了，抢婚他确实完全小头发力冲动了，但如果和那个海王结婚结果更差了，所以阴差阳错干了件好事"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047449769954643968",
+        "conversation_id": "2124769583966154792",
+        "created_at": "2026-11-24T17:44:43.000Z",
+        "display_text_range": [
+          13,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:44:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125284493808529521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125284493808529521",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125259455046824374",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER ben一个刚毕业的年轻人抵不住诱惑彻底堕落了，到后面不是又抽烟又干嘛干嘛的，我是真不知道他怎么还要死缠烂打她女儿，抢婚之后确实迷茫但是他有想过后果吗，考虑过女方之后要面对的压力吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125288518285210106",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 574,
+          "following_count": 470,
+          "like_count": 12779,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 2934
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T22:57:32.000Z",
+        "description": "我只是想找人聊天",
+        "id": "2047449769954643968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125284493808529521",
+        "name": "上海新浪潮大王",
+        "pinned_tweet_id": "2092689628637929696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047449769954643968/1787735046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092538563971936256/t18KnmXv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 36,
+          "like_count": 522,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "IanTsai322555",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

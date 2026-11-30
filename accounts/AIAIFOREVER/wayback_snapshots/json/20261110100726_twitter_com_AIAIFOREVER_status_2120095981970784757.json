@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120095981970784757",
+    "created_at": "2026-11-10T10:07:26.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T11:07:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120095981970784757"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/piggie320/stat…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/piggie320/status/2119791486627979470",
+          "start": 7,
+          "url": "https://t.co/Mwuxmb6JWp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120095981970784757",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119791486627979470",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也想吃奈子 https://t.co/Mwuxmb6JWp"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120095981970784757",
+        "created_at": "2026-11-10T10:07:26.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T11:07:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120095981970784757"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/piggie320/stat…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/piggie320/status/2119791486627979470",
+              "start": 7,
+              "url": "https://t.co/Mwuxmb6JWp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120095981970784757",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119791486627979470",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也想吃奈子 https://t.co/Mwuxmb6JWp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2119451338144993280",
+        "conversation_id": "2119791486627979470",
+        "created_at": "2026-11-09T13:57:28.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:57:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119791486627979470"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119791486627979470",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 185,
+          "impression_count": 189335,
+          "like_count": 1648,
+          "quote_count": 11,
+          "reply_count": 107,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "超级喜欢女朋友的胸，每次看见女朋友的胸都想掐死，想把她的胸割下来吃掉。。太他妈美味了我操。做爱的时候舔她的胸她会发抖，每次都恨自己为什么不能长两张嘴把两个奈子都舔到，太他妈涩情了。事已至此，好想吃奈子 。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120095981970784757",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 547,
+          "following_count": 461,
+          "like_count": 12311,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2775
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T15:29:01.000Z",
+        "description": "wlw",
+        "id": "2119451338144993280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120042956526956777",
+        "name": "piggie",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119451338144993280/1794194916",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119633380165951488/X5W9iI3V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 14,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "piggie320",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

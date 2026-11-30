@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2118416517763330108",
+    "created_at": "2026-11-06T02:01:56.000Z",
+    "display_text_range": [
+      14,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:01:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118524249824739563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2003877110927298560",
+          "start": 0,
+          "username": "foxxx1289289"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118524249824739563",
+    "in_reply_to_user_id": "2003877110927298560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118444061707366692",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@foxxx1289289 Poto就有1680的吧，年初大悲好像也有1680，现在大家都发现你⏰韭菜好割了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2118416517763330108",
+        "created_at": "2026-11-06T02:01:56.000Z",
+        "display_text_range": [
+          14,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118524249824739563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2003877110927298560",
+              "start": 0,
+              "username": "foxxx1289289"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118524249824739563",
+        "in_reply_to_user_id": "2003877110927298560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118444061707366692",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@foxxx1289289 Poto就有1680的吧，年初大悲好像也有1680，现在大家都发现你⏰韭菜好割了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2003877110927298560",
+        "conversation_id": "2118416517763330108",
+        "created_at": "2026-11-05T20:43:17.000Z",
+        "display_text_range": [
+          13,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:43:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118444061707366692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118444061707366692",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118416517763330108",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER 最近有什么剧已经贵到1680了吗，这个票价未免太离谱\n不过有些大热剧会有不少增票，可能说的是这部分吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118524249824739563",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 493,
+          "following_count": 446,
+          "like_count": 12164,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2713
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-24T17:15:21.000Z",
+        "description": "",
+        "id": "2003877110927298560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118444061707366692",
+        "name": "foxxx",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057445277662060544/vMYsHAun_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 93,
+          "like_count": 2528,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "foxxx1289289",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

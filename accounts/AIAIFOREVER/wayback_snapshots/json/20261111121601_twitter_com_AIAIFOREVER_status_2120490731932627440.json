@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120095981970784757",
+    "created_at": "2026-11-11T12:16:01.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T13:16:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120490731932627440"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2003081079931166720",
+          "start": 0,
+          "username": "Winterweather01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120490731932627440",
+    "in_reply_to_user_id": "2003081079931166720",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120476619773243419",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Winterweather01 可以"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120095981970784757",
+        "created_at": "2026-11-11T12:16:01.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:16:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120490731932627440"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2003081079931166720",
+              "start": 0,
+              "username": "Winterweather01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120490731932627440",
+        "in_reply_to_user_id": "2003081079931166720",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120476619773243419",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Winterweather01 可以"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2003081079931166720",
+        "conversation_id": "2120095981970784757",
+        "created_at": "2026-11-11T11:19:57.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T12:19:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120476619773243419"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120476619773243419",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120095981970784757",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER 吃一下你的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120490731932627440",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 463,
+          "like_count": 12335,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2786
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-22T12:32:20.000Z",
+        "description": "每天都在混吃等死",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hhhh33921",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hhhh33921",
+                "start": 0,
+                "url": "https://t.co/TftLGguoov"
+              }
+            ]
+          }
+        },
+        "id": "2003081079931166720",
+        "is_identity_verified": false,
+        "location": "神",
+        "most_recent_tweet_id": "2120482184280887339",
+        "name": "火腿扒麦满分",
+        "pinned_tweet_id": "2100596307031384475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2003081079931166720/1784666441",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110143164329918464/1PTUH3IE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 102,
+          "like_count": 836,
+          "listed_count": 1,
+          "media_count": 396,
+          "tweet_count": 1760
+        },
+        "url": "https://t.co/TftLGguoov",
+        "username": "Winterweather01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

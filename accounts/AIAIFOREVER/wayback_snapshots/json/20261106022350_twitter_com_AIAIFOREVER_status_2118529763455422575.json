@@ -1,0 +1,108 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2118529763455422575",
+    "created_at": "2026-11-06T02:23:50.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:23:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118529763455422575"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118529763455422575",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "那些小腿毛说什么我们不喜欢xwh是因为没有充实生活，你们生活这么充实别上网了呗，我不知道把一对素人土逼情侣当再造父母的人是有多空心，人家享受的被追捧的情绪价值和赚的米可不会分给你们一点，正规军觉得是这个互联网最傻逼的群体之一，xwh这个体量在推觉得是网红了吧，没人会闲着没事批判真素人的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2118529763455422575",
+        "created_at": "2026-11-06T02:23:50.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:23:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118529763455422575"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118529763455422575",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "那些小腿毛说什么我们不喜欢xwh是因为没有充实生活，你们生活这么充实别上网了呗，我不知道把一对素人土逼情侣当再造父母的人是有多空心，人家享受的被追捧的情绪价值和赚的米可不会分给你们一点，正规军觉得是这个互联网最傻逼的群体之一，xwh这个体量在推觉得是网红了吧，没人会闲着没事批判真素人的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118529763455422575",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 493,
+          "following_count": 446,
+          "like_count": 12164,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2714
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2109861122706981156",
+    "created_at": "2026-10-13T06:16:13.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T07:16:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109890934058201123"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2071048854594891776",
+          "start": 0,
+          "username": "yoshiakira24"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109890934058201123",
+    "in_reply_to_user_id": "2071048854594891776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109885658840158246",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yoshiakira24 妈咪何以为"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 848,
+        "media_key": "3_2109885638346760192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfRzzZbYAAOm6r.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1960,
+        "media_key": "3_2109885646114570240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfR0QVawAAMdV9.jpg",
+        "width": 2614
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2109861122706981156",
+        "created_at": "2026-10-13T06:16:13.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:16:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109890934058201123"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2071048854594891776",
+              "start": 0,
+              "username": "yoshiakira24"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109890934058201123",
+        "in_reply_to_user_id": "2071048854594891776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109885658840158246",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yoshiakira24 妈咪何以为"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109885638346760192",
+            "3_2109885646114570240"
+          ]
+        },
+        "author_id": "2071048854594891776",
+        "conversation_id": "2109861122706981156",
+        "created_at": "2026-10-13T05:55:15.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109885658840158246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tD53hBtUmo",
+              "end": 36,
+              "expanded_url": "https://x.com/yoshiakira24/status/2109885658840158246/photo/1",
+              "media_key": "3_2109885638346760192",
+              "start": 13,
+              "url": "https://t.co/tD53hBtUmo"
+            },
+            {
+              "display_url": "pic.x.com/tD53hBtUmo",
+              "end": 36,
+              "expanded_url": "https://x.com/yoshiakira24/status/2109885658840158246/photo/1",
+              "media_key": "3_2109885646114570240",
+              "start": 13,
+              "url": "https://t.co/tD53hBtUmo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109885658840158246",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109885638346760192"
+          },
+          {
+            "media_key": "3_2109885646114570240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109861122706981156",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER https://t.co/tD53hBtUmo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109890934058201123",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 479,
+          "following_count": 436,
+          "like_count": 11006,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 2507
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-28T01:52:55.000Z",
+        "description": "この世をば 我が世とぞ思ふ 望月の 欠けたること無しと思へば\n飞舞教师躺平中 求互fo IP郑州",
+        "id": "2071048854594891776",
+        "is_identity_verified": false,
+        "location": "伊谢尔伦共和政府",
+        "most_recent_tweet_id": "2109887746521321951",
+        "name": "義詮Kanan",
+        "pinned_tweet_id": "2094667999966003447",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071048854594891776/1785733663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084144156000366592/KSFv4Ylo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 275,
+          "following_count": 879,
+          "like_count": 1271,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 465
+        },
+        "url": "",
+        "username": "yoshiakira24",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

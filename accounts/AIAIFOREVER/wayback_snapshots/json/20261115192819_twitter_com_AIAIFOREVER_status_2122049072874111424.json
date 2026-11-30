@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2122049072874111424",
+    "created_at": "2026-11-15T19:28:19.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T20:28:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122049072874111424"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1295770106891558915",
+          "start": 3,
+          "username": "abozukkini"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122049072874111424",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 548
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121739110662467806",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @abozukkini: Odeio recaída de depressão, e a pior parte é quem convive comigo no dia a dia perguntando se eu tô chateado ou algo acontec…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2122049072874111424",
+        "created_at": "2026-11-15T19:28:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T20:28:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122049072874111424"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1295770106891558915",
+              "start": 3,
+              "username": "abozukkini"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122049072874111424",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 548
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121739110662467806",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @abozukkini: Odeio recaída de depressão, e a pior parte é quem convive comigo no dia a dia perguntando se eu tô chateado ou algo acontec…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1295770106891558915",
+        "conversation_id": "2121739110662467806",
+        "created_at": "2026-11-14T22:56:38.000Z",
+        "display_text_range": [
+          0,
+          252
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T23:56:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121739110662467806"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121739110662467806",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 25452,
+          "like_count": 2008,
+          "quote_count": 26,
+          "reply_count": 8,
+          "retweet_count": 548
+        },
+        "reply_settings": "everyone",
+        "text": "Odeio recaída de depressão, e a pior parte é quem convive comigo no dia a dia perguntando se eu tô chateado ou algo aconteceu. \nTô tentando esconder o máximo que posso pra não encher a cabeça ou o saco de ninguém, logo logo passa e tudo volta ao normal"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122049072874111424",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 563,
+          "following_count": 467,
+          "like_count": 12478,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2826
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-18T17:10:50.000Z",
+        "description": "Preguiçoso competente\nEle/dele\n22y",
+        "id": "1295770106891558915",
+        "is_identity_verified": false,
+        "location": "Rio de Janeiro, Brazil",
+        "most_recent_tweet_id": "2122001389526176134",
+        "name": "zukkine",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1295770106891558915/1783083781",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063076492909719552/LAPlvK8h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 329,
+          "like_count": 17786,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3099
+        },
+        "url": "",
+        "username": "abozukkini",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

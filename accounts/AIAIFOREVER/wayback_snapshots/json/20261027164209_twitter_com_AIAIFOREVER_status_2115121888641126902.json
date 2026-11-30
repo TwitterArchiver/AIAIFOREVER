@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2115121888641126902",
+    "created_at": "2026-10-27T16:42:09.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:42:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115121888641126902"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ji_ba438/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/ji_ba438/status/2114999149007646753",
+          "start": 5,
+          "url": "https://t.co/fEaulaBDNE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115121888641126902",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114999149007646753",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "完全同意 https://t.co/fEaulaBDNE"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2115121888641126902",
+        "created_at": "2026-10-27T16:42:09.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:42:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115121888641126902"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ji_ba438/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/ji_ba438/status/2114999149007646753",
+              "start": 5,
+              "url": "https://t.co/fEaulaBDNE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115121888641126902",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114999149007646753",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "完全同意 https://t.co/fEaulaBDNE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1911495718793064449",
+        "conversation_id": "2114998344443728204",
+        "created_at": "2026-10-27T08:34:26.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:34:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114999149007646753"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114999149007646753",
+        "in_reply_to_user_id": "1911495718793064449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114998344443728204",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "别他妈天天上来说自己来推就是看黄的还对别人发的东西指手画脚，你几把的是谁啊？真把普通的外网社媒当成色情网站的你们才是真的乐子😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115121888641126902",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 434,
+          "like_count": 11811,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2648
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-13T19:04:38.000Z",
+        "description": "不聊骚不互看，我只是一个精神病，一个傻子，我想说啥就说啥，看我不爽的话你把手机砸了我就消失了😆\n女孩子互fo交朋友请DM☺️",
+        "id": "1911495718793064449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115033524583702768",
+        "name": "火鸡味锅巴",
+        "pinned_tweet_id": "2095363309574955520",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015329584317870080/Vqe4XEjL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 246,
+          "like_count": 4773,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 1870
+        },
+        "url": "",
+        "username": "ji_ba438",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

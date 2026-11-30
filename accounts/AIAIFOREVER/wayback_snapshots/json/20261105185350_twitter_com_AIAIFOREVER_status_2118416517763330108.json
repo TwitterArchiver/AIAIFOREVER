@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2118416517763330108",
+    "created_at": "2026-11-05T18:53:50.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T19:53:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118416517763330108"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/llama3_114514/…",
+          "end": 96,
+          "expanded_url": "https://twitter.com/llama3_114514/status/2118306282365198446",
+          "start": 73,
+          "url": "https://t.co/ReEtUFWOVF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118416517763330108",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118306282365198446",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "音乐剧对于圈外人也有这么多社交价值吗，，，临期的热门音乐剧基本只1080/1280/1480/1680的票价了吧，而且位置还不好，连座的概率更低 https://t.co/ReEtUFWOVF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2118416517763330108",
+        "created_at": "2026-11-05T18:53:50.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T19:53:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118416517763330108"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/llama3_114514/…",
+              "end": 96,
+              "expanded_url": "https://twitter.com/llama3_114514/status/2118306282365198446",
+              "start": 73,
+              "url": "https://t.co/ReEtUFWOVF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118416517763330108",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118306282365198446",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "音乐剧对于圈外人也有这么多社交价值吗，，，临期的热门音乐剧基本只1080/1280/1480/1680的票价了吧，而且位置还不好，连座的概率更低 https://t.co/ReEtUFWOVF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1799862709824954368",
+        "conversation_id": "2118306282365198446",
+        "created_at": "2026-11-05T11:35:48.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:32:41.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118305496490725719",
+          "2118306282365198446"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118306282365198446",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 421,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们应该清楚地意识到∶\n音乐剧、演唱会、滑雪、攀岩、骑行甚至是剧本杀带来的社交价值和符号价值早就远远超过了其直接体验价值\n“给人台阶和理由”这件事非常重要，你不能让_明着承认自己是_"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118416517763330108",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 492,
+          "following_count": 444,
+          "like_count": 12205,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2713
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-09T17:55:01.000Z",
+        "description": "直至未知之境",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/love_myself344…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/love_myself34492",
+                "start": 0,
+                "url": "https://t.co/erdMuxFjD9"
+              }
+            ]
+          }
+        },
+        "id": "1799862709824954368",
+        "is_identity_verified": false,
+        "location": "0x00000000",
+        "most_recent_tweet_id": "2118400455294554397",
+        "name": "Aries",
+        "pinned_tweet_id": "2092949570485698698",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105324267860856833/IgMFD1VR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1087,
+          "following_count": 258,
+          "like_count": 259,
+          "listed_count": 1,
+          "media_count": 127,
+          "tweet_count": 986
+        },
+        "url": "https://t.co/erdMuxFjD9",
+        "username": "llama3_114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

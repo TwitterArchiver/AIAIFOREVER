@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2121930232282349778",
+    "created_at": "2026-11-15T11:36:05.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:36:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121930232282349778"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Tnk_Chiyo/stat…",
+          "end": 60,
+          "expanded_url": "https://twitter.com/Tnk_Chiyo/status/2121671263295025271",
+          "start": 37,
+          "url": "https://t.co/7RZEE39vrb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121930232282349778",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121671263295025271",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "要是拍了一小段或者一张照片自己留作纪念也还好吧，但是发在公共平台是hyw https://t.co/7RZEE39vrb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2622,
+        "media_key": "3_2121671257032937472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGwxGWa0AAC0aK.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2121930232282349778",
+        "created_at": "2026-11-15T11:36:05.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:36:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121930232282349778"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Tnk_Chiyo/stat…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/Tnk_Chiyo/status/2121671263295025271",
+              "start": 37,
+              "url": "https://t.co/7RZEE39vrb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121930232282349778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121671263295025271",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "要是拍了一小段或者一张照片自己留作纪念也还好吧，但是发在公共平台是hyw https://t.co/7RZEE39vrb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121671257032937472"
+          ]
+        },
+        "author_id": "1641795821078474754",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121671263295025271",
+        "created_at": "2026-11-14T18:27:02.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:15:17.000Z",
+          "edits_remaining": 2,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121668305761251389",
+          "2121669204671939031",
+          "2121670146569998650",
+          "2121671263295025271"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7XGVur9J4L",
+              "end": 64,
+              "expanded_url": "https://x.com/Tnk_Chiyo/status/2121671263295025271/photo/1",
+              "media_key": "3_2121671257032937472",
+              "start": 41,
+              "url": "https://t.co/7XGVur9J4L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121671263295025271",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121671257032937472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 8300,
+          "like_count": 48,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "什么叫，你盗摄，光明正大发出来\n？\nルールちゃんと守れへんならライブ見るなクズ😅 https://t.co/7XGVur9J4L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121930232282349778",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 558,
+          "following_count": 465,
+          "like_count": 12447,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2812
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-31T13:34:38.000Z",
+        "description": "多言語垢🇭🇰広東語 🇯🇵日本語 🇨🇳中国語 /Formula 1～ 虹ヶ咲🌈/Aqours💧/ユーフォ🎺/ゆるキャン🏕/崩壊3rd～～天王寺璃奈激推し🛜愛車～ダイハツ テリオス",
+        "id": "1641795821078474754",
+        "is_identity_verified": false,
+        "location": "虹ヶ咲学園/北宇治高校/圣芙蕾雅学园",
+        "most_recent_tweet_id": "2121901813029048793",
+        "name": "千代_ChiyoTnk",
+        "pinned_tweet_id": "2039855398304497689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641795821078474754/1791910110",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046674098915549184/3D53e3oL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 537,
+          "following_count": 868,
+          "like_count": 13207,
+          "listed_count": 1,
+          "media_count": 1257,
+          "tweet_count": 4965
+        },
+        "url": "",
+        "username": "Tnk_Chiyo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

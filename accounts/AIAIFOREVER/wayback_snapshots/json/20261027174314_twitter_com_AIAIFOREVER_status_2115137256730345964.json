@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2115137256730345964",
+    "created_at": "2026-10-27T17:43:14.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T18:43:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115137256730345964"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2065531586011975680",
+          "start": 3,
+          "username": "Fallaciphobia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115137256730345964",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114815769535991879",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Fallaciphobia: 酒精这种东西如果是二十一世纪在实验室里被发现现在大概和甲基苯丙胺一个管制标准，但是好消息是各民族早在千年前就整出来了这玩意，所以我现在才能喝的乐呵呵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2115137256730345964",
+        "created_at": "2026-10-27T17:43:14.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T18:43:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115137256730345964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2065531586011975680",
+              "start": 3,
+              "username": "Fallaciphobia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115137256730345964",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114815769535991879",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Fallaciphobia: 酒精这种东西如果是二十一世纪在实验室里被发现现在大概和甲基苯丙胺一个管制标准，但是好消息是各民族早在千年前就整出来了这玩意，所以我现在才能喝的乐呵呵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065531586011975680",
+        "conversation_id": "2114815769535991879",
+        "created_at": "2026-10-26T20:25:45.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T21:25:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114815769535991879"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114815769535991879",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 31269,
+          "like_count": 564,
+          "quote_count": 3,
+          "reply_count": 21,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "酒精这种东西如果是二十一世纪在实验室里被发现现在大概和甲基苯丙胺一个管制标准，但是好消息是各民族早在千年前就整出来了这玩意，所以我现在才能喝的乐呵呵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115137256730345964",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 434,
+          "like_count": 11825,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2649
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-12T20:28:45.000Z",
+        "description": "@kobayashmiyako",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 0,
+                "username": "kobayashmiyako"
+              }
+            ]
+          }
+        },
+        "id": "2065531586011975680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115117018647036113",
+        "name": "关于我转生成白色石头的小渡口这件事",
+        "pinned_tweet_id": "2105222812168487109",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065531586011975680/1789241650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104814154070564864/W2XNLdM4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 57,
+          "like_count": 1222,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 340
+        },
+        "url": "",
+        "username": "Fallaciphobia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

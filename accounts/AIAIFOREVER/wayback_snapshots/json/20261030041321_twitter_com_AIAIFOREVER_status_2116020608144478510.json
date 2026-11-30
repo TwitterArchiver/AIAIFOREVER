@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2116020608144478510",
+    "created_at": "2026-10-30T04:13:21.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T05:13:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116020608144478510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1537406821220384768",
+          "start": 3,
+          "username": "sadlyme0311"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116020608144478510",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115902210228068570",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sadlyme0311: 推上现在完全把bdsm当mbti来用了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2116020608144478510",
+        "created_at": "2026-10-30T04:13:21.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:13:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116020608144478510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1537406821220384768",
+              "start": 3,
+              "username": "sadlyme0311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116020608144478510",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115902210228068570",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sadlyme0311: 推上现在完全把bdsm当mbti来用了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1537406821220384768",
+        "conversation_id": "2115902210228068570",
+        "created_at": "2026-10-29T20:22:53.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T21:22:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115902210228068570"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115902210228068570",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 13964,
+          "like_count": 406,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "推上现在完全把bdsm当mbti来用了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116020608144478510",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 492,
+          "following_count": 434,
+          "like_count": 11913,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2654
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-16T12:08:58.000Z",
+        "description": "потерянный рай by aria 0:45",
+        "id": "1537406821220384768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115922990101823638",
+        "name": "清",
+        "pinned_tweet_id": "2115221124791607754",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111235504523882496/9ofrHK6m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2370,
+          "following_count": 45,
+          "like_count": 167,
+          "listed_count": 3,
+          "media_count": 5,
+          "tweet_count": 197
+        },
+        "url": "",
+        "username": "sadlyme0311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

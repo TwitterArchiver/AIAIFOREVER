@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2115165589824225425",
+    "created_at": "2026-10-27T19:35:49.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T20:35:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115165589824225425"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hhsboringlife/…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/hhsboringlife/status/2114734938016919917",
+          "start": 26,
+          "url": "https://t.co/XycVoTDz91"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115165589824225425",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114734938016919917",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "所以我现在巨想开一个有0个线下见过我的人认识的小号 https://t.co/XycVoTDz91"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2115165589824225425",
+        "created_at": "2026-10-27T19:35:49.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T20:35:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115165589824225425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hhsboringlife/…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/hhsboringlife/status/2114734938016919917",
+              "start": 26,
+              "url": "https://t.co/XycVoTDz91"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115165589824225425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114734938016919917",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "所以我现在巨想开一个有0个线下见过我的人认识的小号 https://t.co/XycVoTDz91"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1765624131171860480",
+        "conversation_id": "2114734938016919917",
+        "created_at": "2026-10-26T15:04:33.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:04:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114734938016919917"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114734938016919917",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 24036,
+          "like_count": 659,
+          "quote_count": 13,
+          "reply_count": 75,
+          "retweet_count": 102
+        },
+        "reply_settings": "everyone",
+        "text": "从微信躲到微博 从微博躲到X 从X躲到豆瓣 再从大号躲到小号 问自己究竟在躲什么 大概只是想要一个不被他人评价对错 尽情发泄自己所有情绪的地方罢了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115165589824225425",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 435,
+          "like_count": 11859,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2656
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-07T06:23:01.000Z",
+        "description": "infp医生 brat 想要很多很多爱 防走丢@gu6969956",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "gu6969956"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/domenico94511",
+                "end": 23,
+                "expanded_url": "https://ngl.link/domenico94511",
+                "start": 0,
+                "url": "https://t.co/Kz3oySgYvO"
+              }
+            ]
+          }
+        },
+        "id": "1765624131171860480",
+        "is_identity_verified": false,
+        "location": "🚪188 解锁超绝碎碎念",
+        "most_recent_tweet_id": "2115098162012811350",
+        "name": "不潮不用花钱",
+        "pinned_tweet_id": "1832801159679230320",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1765624131171860480/1760414894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1767632032094720001/mDAvQk0q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4037,
+          "following_count": 262,
+          "like_count": 4266,
+          "listed_count": 10,
+          "media_count": 949,
+          "tweet_count": 5471
+        },
+        "url": "https://t.co/Kz3oySgYvO",
+        "username": "hhsboringlife",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

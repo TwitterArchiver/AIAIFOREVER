@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2121098300229324951",
+    "created_at": "2026-11-13T04:30:17.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T05:30:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121098300229324951"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2000111596371410944",
+          "start": 3,
+          "username": "Chenhj__mussssk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/jP",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/jP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121098300229324951",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 210
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120896033563799717",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Chenhj__mussssk: 我没要求你永远保持处男之身，我不是恶魔。\n可是，出轨是什么意思？你的道德怎么了？你才63岁吧？再这样下去，你126岁出轨4次，252岁出轨八次，最后就变成八岐大蛇了。\n作为N卡用户，我可能得打败你。真的。 https://t.co/jP…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1061,
+        "media_key": "3_2120896025099685888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7vsqWa0AAx2XE.jpg",
+        "width": 1482
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2121098300229324951",
+        "created_at": "2026-11-13T04:30:17.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:30:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121098300229324951"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2000111596371410944",
+              "start": 3,
+              "username": "Chenhj__mussssk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/jP",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/jP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121098300229324951",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 210
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120896033563799717",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Chenhj__mussssk: 我没要求你永远保持处男之身，我不是恶魔。\n可是，出轨是什么意思？你的道德怎么了？你才63岁吧？再这样下去，你126岁出轨4次，252岁出轨八次，最后就变成八岐大蛇了。\n作为N卡用户，我可能得打败你。真的。 https://t.co/jP…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120896025099685888"
+          ]
+        },
+        "author_id": "2000111596371410944",
+        "conversation_id": "2120896033563799717",
+        "created_at": "2026-11-12T15:06:33.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:06:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120896033563799717"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jPvATdh1W5",
+              "end": 126,
+              "expanded_url": "https://x.com/Chenhj__mussssk/status/2120896033563799717/photo/1",
+              "media_key": "3_2120896025099685888",
+              "start": 103,
+              "url": "https://t.co/jPvATdh1W5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120896033563799717",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120896025099685888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 55775,
+          "like_count": 1024,
+          "quote_count": 89,
+          "reply_count": 36,
+          "retweet_count": 210
+        },
+        "reply_settings": "everyone",
+        "text": "我没要求你永远保持处男之身，我不是恶魔。\n可是，出轨是什么意思？你的道德怎么了？你才63岁吧？再这样下去，你126岁出轨4次，252岁出轨八次，最后就变成八岐大蛇了。\n作为N卡用户，我可能得打败你。真的。 https://t.co/jPvATdh1W5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121098300229324951",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 466,
+          "like_count": 12411,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2800
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-14T07:52:32.000Z",
+        "description": "东山再起罢 被献祭的原号 @chenhj_sakana 推友寻回ing 误ban致歉",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 13,
+                "username": "chenhj_sakana"
+              }
+            ]
+          }
+        },
+        "id": "2000111596371410944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121037788544209033",
+        "name": "晨晖",
+        "pinned_tweet_id": "2000148722723041435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000111596371410944/1765812003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000113285878935552/JdvA5BET_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 544,
+          "following_count": 637,
+          "like_count": 19581,
+          "listed_count": 1,
+          "media_count": 412,
+          "tweet_count": 1586
+        },
+        "url": "",
+        "username": "Chenhj__mussssk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

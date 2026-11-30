@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2116208719998718010",
+    "created_at": "2026-10-30T16:40:50.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T17:40:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116208719998718010"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/snowandflame/s…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/snowandflame/status/2116056387981819925",
+          "start": 21,
+          "url": "https://t.co/U8NxImWrk3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116208719998718010",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116056387981819925",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好绝望啊越是不能逃避的重要课题越想逃避啊 https://t.co/U8NxImWrk3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2116208719998718010",
+        "created_at": "2026-10-30T16:40:50.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:40:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116208719998718010"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/snowandflame/s…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/snowandflame/status/2116056387981819925",
+              "start": 21,
+              "url": "https://t.co/U8NxImWrk3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116208719998718010",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116056387981819925",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好绝望啊越是不能逃避的重要课题越想逃避啊 https://t.co/U8NxImWrk3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1481862522114576385",
+        "conversation_id": "2116056387981819925",
+        "created_at": "2026-10-30T06:35:31.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T07:35:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116056387981819925"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116056387981819925",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近悟出来了逃避的用法，面对自己的课题要迎难而上，人生越逃越是一坨，难以实现的目标要去完成，绝对不可沉溺在享乐里。而面对与他人的社交关系问题，能逃则逃，而且是肉身逃，物理逃，逃得越远越好，远到这个人际关系的问题看起来是那么渺小，再像弹鼻屎一样轻轻一弹即可。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116208719998718010",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 491,
+          "following_count": 435,
+          "like_count": 11944,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2663
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-14T05:35:45.000Z",
+        "description": "不是...你们...我...蒽...唉",
+        "id": "1481862522114576385",
+        "is_identity_verified": false,
+        "location": "海豚墓场",
+        "most_recent_tweet_id": "2116149672834466274",
+        "name": "flame ⛷️❄️",
+        "pinned_tweet_id": "2108928368725172277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481862522114576385/1684510945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1602611623201771520/QnG5pQNq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 355,
+          "following_count": 217,
+          "like_count": 3255,
+          "listed_count": 1,
+          "media_count": 125,
+          "tweet_count": 4045
+        },
+        "url": "",
+        "username": "snowandflame",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

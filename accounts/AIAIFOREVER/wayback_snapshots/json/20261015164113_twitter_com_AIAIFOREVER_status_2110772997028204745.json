@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2110772997028204745",
+    "created_at": "2026-10-15T16:41:13.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T17:41:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110772997028204745"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2089404598159351809",
+          "start": 3,
+          "username": "Nunkytq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110772997028204745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 130
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110400816675000635",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nunkytq: 敏感是一件特别尴尬的事 比如我该如何鼓起勇气告诉你我的感受 因为我从某些细节上感觉你不太对劲 这让我觉得你好像很讨厌我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2110772997028204745",
+        "created_at": "2026-10-15T16:41:13.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:41:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110772997028204745"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2089404598159351809",
+              "start": 3,
+              "username": "Nunkytq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110772997028204745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 130
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110400816675000635",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nunkytq: 敏感是一件特别尴尬的事 比如我该如何鼓起勇气告诉你我的感受 因为我从某些细节上感觉你不太对劲 这让我觉得你好像很讨厌我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089404598159351809",
+        "conversation_id": "2110400816675000635",
+        "created_at": "2026-10-14T16:02:18.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T17:02:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110400816675000635"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110400816675000635",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 12412,
+          "like_count": 709,
+          "quote_count": 11,
+          "reply_count": 17,
+          "retweet_count": 130
+        },
+        "reply_settings": "everyone",
+        "text": "敏感是一件特别尴尬的事 比如我该如何鼓起勇气告诉你我的感受 因为我从某些细节上感觉你不太对劲 这让我觉得你好像很讨厌我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110772997028204745",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 481,
+          "following_count": 435,
+          "like_count": 11362,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2541
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T17:34:51.000Z",
+        "description": "",
+        "id": "2089404598159351809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110766179757502923",
+        "name": "Nun",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089404598159351809/1786988252",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089406146641813504/tC2hlxdv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146,
+          "following_count": 5,
+          "like_count": 211,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 151
+        },
+        "url": "",
+        "username": "Nunkytq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

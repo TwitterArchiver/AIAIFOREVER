@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120509712500449441",
+    "created_at": "2026-11-11T13:31:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T14:31:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120509712500449441"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1972097139896684544",
+          "start": 3,
+          "username": "ovo000h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120509712500449441",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 242
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120334070416850984",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovo000h: 我喜欢一个人第一反应就是自卑。\n如果有人说喜欢我，我会一直怀疑，因为觉得自已长得不好看 ，性格也没有那么好，有时候真的很羡慕其他人可以谈到两个人互相喜欢的恋爱，我这个人总是瞎想，对方看着我的时候我不敢跟他对视，我太自卑了对不起，如果我能自信点就好了 我…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120509712500449441",
+        "created_at": "2026-11-11T13:31:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:31:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120509712500449441"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1972097139896684544",
+              "start": 3,
+              "username": "ovo000h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120509712500449441",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 242
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120334070416850984",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovo000h: 我喜欢一个人第一反应就是自卑。\n如果有人说喜欢我，我会一直怀疑，因为觉得自已长得不好看 ，性格也没有那么好，有时候真的很羡慕其他人可以谈到两个人互相喜欢的恋爱，我这个人总是瞎想，对方看着我的时候我不敢跟他对视，我太自卑了对不起，如果我能自信点就好了 我…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972097139896684544",
+        "conversation_id": "2120334070416850984",
+        "created_at": "2026-11-11T01:53:30.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:53:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120334070416850984"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120334070416850984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 23677,
+          "like_count": 1059,
+          "quote_count": 23,
+          "reply_count": 24,
+          "retweet_count": 242
+        },
+        "reply_settings": "everyone",
+        "text": "我喜欢一个人第一反应就是自卑。\n如果有人说喜欢我，我会一直怀疑，因为觉得自已长得不好看 ，性格也没有那么好，有时候真的很羡慕其他人可以谈到两个人互相喜欢的恋爱，我这个人总是瞎想，对方看着我的时候我不敢跟他对视，我太自卑了对不起，如果我能自信点就好了 我一定会认真的看着你的眼睛。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120509712500449441",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 464,
+          "like_count": 12346,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2789
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-28T00:33:09.000Z",
+        "description": "活着玩的\n为什么你们不私信找我玩。😭",
+        "id": "1972097139896684544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120403865892012308",
+        "name": "社交孤儿",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113107687928123392/2ZHKUqSE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2219,
+          "following_count": 2,
+          "like_count": 347,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 235
+        },
+        "url": "",
+        "username": "ovo000h",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2124343458018238638",
+    "created_at": "2026-11-22T06:39:51.000Z",
+    "display_text_range": [
+      10,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T07:39:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124392399241925063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1687782209355436032",
+          "start": 0,
+          "username": "Han_YiYo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124392399241925063",
+    "in_reply_to_user_id": "1687782209355436032",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124343458018238638",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Han_YiYo 我完全支持所有nsy全部变成韩国入"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2124343458018238638",
+        "created_at": "2026-11-22T06:39:51.000Z",
+        "display_text_range": [
+          10,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T07:39:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124392399241925063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1687782209355436032",
+              "start": 0,
+              "username": "Han_YiYo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124392399241925063",
+        "in_reply_to_user_id": "1687782209355436032",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124343458018238638",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Han_YiYo 我完全支持所有nsy全部变成韩国入"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1687782209355436032",
+        "conversation_id": "2124343458018238638",
+        "created_at": "2026-11-22T03:25:23.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:25:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124343458018238638"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jaemyung_lee/s…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/jaemyung_lee/status/2122988472994791476",
+              "start": 25,
+              "url": "https://t.co/a61aywNsJq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124343458018238638",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122988472994791476",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "进藤天音我再也不说你哈韩了快点加入韩国籍来⏰吧😭 https://t.co/a61aywNsJq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124392399241925063",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 470,
+          "like_count": 12509,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 2875
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-05T11:06:58.000Z",
+        "description": "=涵意44. 来自中国🇨🇳上海的otaku ヲタ芸好き可扩3579196659 男 istp 欢迎来找我玩\n简体中文/上海闲话/日本語/English/español/Deutsch\n不喜讨论政治 我认为台湾是一个国家\n喜欢进藤天音/法元明菜/樱井阳菜/渡濑结月",
+        "id": "1687782209355436032",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2124345215041577469",
+        "name": "ワンブンシｫテンイン",
+        "pinned_tweet_id": "2099562825903673737",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687782209355436032/1789400393",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100487608333946880/yzte5Yi9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 179,
+          "like_count": 1687,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 644
+        },
+        "url": "",
+        "username": "Han_YiYo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

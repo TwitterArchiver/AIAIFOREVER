@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120515943302578414",
+    "created_at": "2026-11-11T13:56:12.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T14:56:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120515943302578414"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jqzlpgq/status…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/jqzlpgq/status/2120358284284833961",
+          "start": 5,
+          "url": "https://t.co/GXfBK5WOiv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120515943302578414",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120358284284833961",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "完全是我 https://t.co/GXfBK5WOiv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120515943302578414",
+        "created_at": "2026-11-11T13:56:12.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:56:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120515943302578414"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jqzlpgq/status…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/jqzlpgq/status/2120358284284833961",
+              "start": 5,
+              "url": "https://t.co/GXfBK5WOiv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120515943302578414",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120358284284833961",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "完全是我 https://t.co/GXfBK5WOiv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1959527093198569472",
+        "conversation_id": "2120358284284833961",
+        "created_at": "2026-11-11T03:29:43.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T04:29:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120358284284833961"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120358284284833961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 10342,
+          "like_count": 63,
+          "quote_count": 0,
+          "reply_count": 24,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "亲爱的父亲母亲 假如你们知道你们女儿19岁严重酗酒抽烟od试图吸大麻经常跟别人乱搞半下海你还会为我感到骄傲吗 轻飘飘甩来一张我的offer 说为我骄傲 一切痛苦的来源 都是你们 你们知道吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120515943302578414",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 464,
+          "like_count": 12350,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2790
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-24T08:04:08.000Z",
+        "description": "我保证我是天使\n那啥系/纯血m/喜欢暴力！/也许是k6？\n有🚪",
+        "id": "1959527093198569472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120470697491472421",
+        "name": "OnlyLamb",
+        "pinned_tweet_id": "2090129178058432817",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959527093198569472/1793794056",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089467305927520256/oHwYEw-H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2983,
+          "following_count": 107,
+          "like_count": 2837,
+          "listed_count": 3,
+          "media_count": 121,
+          "tweet_count": 699
+        },
+        "url": "",
+        "username": "jqzlpgq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

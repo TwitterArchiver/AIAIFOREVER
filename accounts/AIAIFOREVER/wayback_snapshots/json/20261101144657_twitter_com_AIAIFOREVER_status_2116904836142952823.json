@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2116891056843497921",
+    "created_at": "2026-11-01T14:46:57.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T15:46:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116904836142952823"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1492034650034044929",
+          "start": 0,
+          "username": "ace_sana_2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116904836142952823",
+    "in_reply_to_user_id": "1492034650034044929",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116891056843497921",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ace_sana_2 把春雨女大女高全砍死"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2116891056843497921",
+        "created_at": "2026-11-01T14:46:57.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:46:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116904836142952823"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1492034650034044929",
+              "start": 0,
+              "username": "ace_sana_2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116904836142952823",
+        "in_reply_to_user_id": "1492034650034044929",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116891056843497921",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ace_sana_2 把春雨女大女高全砍死"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1492034650034044929",
+        "conversation_id": "2116891056843497921",
+        "created_at": "2026-11-01T13:52:12.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:52:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116891056843497921"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116891056843497921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 107,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我本来对春雨女大没意见直到我染了个紫色的头发\n一群死妈的东西一直笑笑笑笑你妈逼呢 还一直在那冷嘲热讽的老子好想把他们杀了气吐了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116904836142952823",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 492,
+          "following_count": 436,
+          "like_count": 12017,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2673
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-11T07:16:10.000Z",
+        "description": "",
+        "id": "1492034650034044929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116897446039343484",
+        "name": "永雏散2.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1492034650034044929/1789906996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101647474255409152/gXxGL9Ri_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 87,
+          "like_count": 1182,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 314
+        },
+        "url": "",
+        "username": "ace_sana_2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

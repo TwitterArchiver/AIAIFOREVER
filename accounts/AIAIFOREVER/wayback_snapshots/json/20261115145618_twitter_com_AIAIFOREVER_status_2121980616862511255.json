@@ -1,0 +1,576 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10041302998",
+          "name": "ラブライブ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2121980616862511255",
+    "created_at": "2026-11-15T14:56:18.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:56:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121980616862511255"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Rikako_Aida/st…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/Rikako_Aida/status/2121942787017040302",
+          "start": 9,
+          "url": "https://t.co/2JD2t2uckU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121980616862511255",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121942787017040302",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "挨打姐，，，，， https://t.co/2JD2t2uckU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2121942774929035264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKnthVaEAAU6Qo.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2121942774933315584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKnthWbYAAmeZT.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1108,
+        "media_key": "3_2121942774903951360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKnthPbUAAiuiV.jpg",
+        "width": 1477
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10041302998",
+              "name": "ラブライブ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2121980616862511255",
+        "created_at": "2026-11-15T14:56:18.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:56:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121980616862511255"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Rikako_Aida/st…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/Rikako_Aida/status/2121942787017040302",
+              "start": 9,
+              "url": "https://t.co/2JD2t2uckU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121980616862511255",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121942787017040302",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "挨打姐，，，，， https://t.co/2JD2t2uckU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121942774929035264",
+            "3_2121942774933315584",
+            "3_2121942774903951360"
+          ]
+        },
+        "author_id": "3692123006",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10041302998",
+              "name": "ラブライブ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Japanese seiyu and actor",
+              "id": "1070725803527139328",
+              "name": "Rikako Aida"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Japanese seiyu and actor",
+              "id": "1070725803527139328",
+              "name": "Rikako Aida"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Japanese seiyu and actor",
+              "id": "1070725803527139328",
+              "name": "Rikako Aida"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1191379707473715201",
+              "name": "Voice actors"
+            }
+          }
+        ],
+        "conversation_id": "2121942787017040302",
+        "created_at": "2026-11-15T12:25:58.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121942787017040302"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 151,
+              "start": 137,
+              "tag": "ラブライブフェス_Day2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YMmGxvOL9O",
+              "end": 176,
+              "expanded_url": "https://x.com/Rikako_Aida/status/2121942787017040302/photo/1",
+              "media_key": "3_2121942774929035264",
+              "start": 153,
+              "url": "https://t.co/YMmGxvOL9O"
+            },
+            {
+              "display_url": "pic.x.com/YMmGxvOL9O",
+              "end": 176,
+              "expanded_url": "https://x.com/Rikako_Aida/status/2121942787017040302/photo/2",
+              "media_key": "3_2121942774933315584",
+              "start": 153,
+              "url": "https://t.co/YMmGxvOL9O"
+            },
+            {
+              "display_url": "pic.x.com/YMmGxvOL9O",
+              "end": 176,
+              "expanded_url": "https://x.com/Rikako_Aida/status/2121942787017040302/photo/3",
+              "media_key": "3_2121942774903951360",
+              "start": 153,
+              "url": "https://t.co/YMmGxvOL9O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121942787017040302",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121942774929035264"
+          },
+          {
+            "media_key": "3_2121942774933315584"
+          },
+          {
+            "media_key": "3_2121942774903951360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 393,
+          "impression_count": 114312,
+          "like_count": 9494,
+          "quote_count": 73,
+          "reply_count": 167,
+          "retweet_count": 2842
+        },
+        "reply_settings": "everyone",
+        "text": "ラブライブ！15周年おめでとうございます🎉\nAqoursとして10年走ってきて、こんな日が来るなんて思ってなかった、、\n\nみんなで頑張って来てよかったと心の底から思えました、、！\n一緒に歌って下さったμ'sの皆さん、本当にありがとうございました✨\nずっとずっと憧れです。\n\n#ラブライブフェス_Day2🍓 https://t.co/YMmGxvOL9O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121980616862511255",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 560,
+          "following_count": 466,
+          "like_count": 12447,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2816
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-09-26T11:36:44.000Z",
+        "description": "声優「ラブライブ！サンシャイン‼︎」桜内梨子役 Aqours／ホラー映画大好き／https://t.co/OAB5WluXIb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "instagram.com/aida_rikako_",
+                "end": 63,
+                "expanded_url": "https://www.instagram.com/aida_rikako_",
+                "start": 40,
+                "url": "https://t.co/OAB5WluXIb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rikakoaida.com",
+                "end": 23,
+                "expanded_url": "https://rikakoaida.com/",
+                "start": 0,
+                "url": "https://t.co/dAdkEfPJ30"
+              }
+            ]
+          }
+        },
+        "id": "3692123006",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121957113207623988",
+        "name": "逢田梨香子",
+        "pinned_tweet_id": "2121172060198338734",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3692123006/1771509599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121226121475928064/hJd6E6GS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 384132,
+          "following_count": 946,
+          "like_count": 35129,
+          "listed_count": 8368,
+          "media_count": 2014,
+          "tweet_count": 12770
+        },
+        "url": "https://t.co/dAdkEfPJ30",
+        "username": "Rikako_Aida",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

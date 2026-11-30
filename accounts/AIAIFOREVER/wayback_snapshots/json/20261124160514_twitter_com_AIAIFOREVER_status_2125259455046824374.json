@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2124769583966154792",
+    "created_at": "2026-11-24T16:05:14.000Z",
+    "display_text_range": [
+      15,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:05:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125259455046824374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2047449769954643968",
+          "start": 0,
+          "username": "IanTsai322555"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125259455046824374",
+    "in_reply_to_user_id": "2047449769954643968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125253386434158672",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IanTsai322555 说真的我前面还挺同情他的，可能是窒息的氛围让我自我代入，所以我对后面的情节感到奇怪，我在想你说的他的[恶心]会不会是mrs Robinson 催化的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2124769583966154792",
+        "created_at": "2026-11-24T16:05:14.000Z",
+        "display_text_range": [
+          15,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:05:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125259455046824374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2047449769954643968",
+              "start": 0,
+              "username": "IanTsai322555"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125259455046824374",
+        "in_reply_to_user_id": "2047449769954643968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125253386434158672",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IanTsai322555 说真的我前面还挺同情他的，可能是窒息的氛围让我自我代入，所以我对后面的情节感到奇怪，我在想你说的他的[恶心]会不会是mrs Robinson 催化的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047449769954643968",
+        "conversation_id": "2124769583966154792",
+        "created_at": "2026-11-24T15:41:07.000Z",
+        "display_text_range": [
+          13,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:41:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125253386434158672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125253386434158672",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124769583966154792",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER 因为男的恶心，ben就是一个死人，什么都想要，必须围着他转。而且这个霍夫曼确实演出一个很恶心的感觉了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125259455046824374",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 470,
+          "like_count": 12775,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 2932
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T22:57:32.000Z",
+        "description": "我只是想找人聊天",
+        "id": "2047449769954643968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125253386434158672",
+        "name": "上海新浪潮大王",
+        "pinned_tweet_id": "2092689628637929696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047449769954643968/1787735046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092538563971936256/t18KnmXv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 36,
+          "like_count": 520,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "IanTsai322555",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

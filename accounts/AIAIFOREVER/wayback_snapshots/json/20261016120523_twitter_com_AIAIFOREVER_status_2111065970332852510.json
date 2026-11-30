@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2111065970332852510",
+    "created_at": "2026-10-16T12:05:23.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T13:05:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111065970332852510"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/six91930301818…",
+          "end": 117,
+          "expanded_url": "https://twitter.com/six919303018180/status/2111002737320337633",
+          "start": 94,
+          "url": "https://t.co/EoCjvsmwjf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111065970332852510",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111002737320337633",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "接hpma陪玩 50/h，声音像小学生，语气像一辈子没和人类说话一样生硬，说话水平像小学没毕业的，操作水平是老板带我飞，性格是爱甩老板脸色，打不过时喜欢压力老板，觉得生活太顺心的可以点我 https://t.co/EoCjvsmwjf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2111065970332852510",
+        "created_at": "2026-10-16T12:05:23.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:05:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111065970332852510"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/six91930301818…",
+              "end": 117,
+              "expanded_url": "https://twitter.com/six919303018180/status/2111002737320337633",
+              "start": 94,
+              "url": "https://t.co/EoCjvsmwjf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111065970332852510",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111002737320337633",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接hpma陪玩 50/h，声音像小学生，语气像一辈子没和人类说话一样生硬，说话水平像小学没毕业的，操作水平是老板带我飞，性格是爱甩老板脸色，打不过时喜欢压力老板，觉得生活太顺心的可以点我 https://t.co/EoCjvsmwjf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1662757137997778944",
+        "conversation_id": "2111002737320337633",
+        "created_at": "2026-10-16T07:54:07.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:54:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111002737320337633"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/niniouo__/stat…",
+              "end": 113,
+              "expanded_url": "https://twitter.com/niniouo__/status/2110997254152880622",
+              "start": 90,
+              "url": "https://t.co/AcPdrGygFE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111002737320337633",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 9021,
+          "like_count": 72,
+          "quote_count": 37,
+          "reply_count": 8,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110997254152880622",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接陪玩 50/h，声音像小学生，语气像一辈子没和人类说话一样生硬，说话水平像小学没毕业的，操作水平是老板带我飞，性格是爱甩老板脸色，打不过时喜欢压力老板，觉得生活太顺心的可以点我 https://t.co/AcPdrGygFE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111065970332852510",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 481,
+          "following_count": 436,
+          "like_count": 11438,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 2557
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-28T09:46:45.000Z",
+        "description": "你怎么舍得让我的泪流向海",
+        "id": "1662757137997778944",
+        "is_identity_verified": false,
+        "location": "不接推广",
+        "most_recent_tweet_id": "2111063041903362527",
+        "name": "玻璃熏纱",
+        "pinned_tweet_id": "2096610769085628706",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662757137997778944/1770211558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107498383472799744/0rjkXr64_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2293,
+          "following_count": 358,
+          "like_count": 43064,
+          "listed_count": 1,
+          "media_count": 274,
+          "tweet_count": 11315
+        },
+        "url": "",
+        "username": "six919303018180",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

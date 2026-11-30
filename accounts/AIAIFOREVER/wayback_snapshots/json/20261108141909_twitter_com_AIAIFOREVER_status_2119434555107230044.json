@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2119179021699449127",
+    "created_at": "2026-11-08T14:19:09.000Z",
+    "display_text_range": [
+      13,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T15:19:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119434555107230044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1867929641538736128",
+          "start": 0,
+          "username": "Skylar10921"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119434555107230044",
+    "in_reply_to_user_id": "1867929641538736128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119179021699449127",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Skylar10921 但是小红书挂链接是不是要500粉丝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2119179021699449127",
+        "created_at": "2026-11-08T14:19:09.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:19:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119434555107230044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1867929641538736128",
+              "start": 0,
+              "username": "Skylar10921"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119434555107230044",
+        "in_reply_to_user_id": "1867929641538736128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119179021699449127",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Skylar10921 但是小红书挂链接是不是要500粉丝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1867929641538736128",
+        "conversation_id": "2119179021699449127",
+        "created_at": "2026-11-07T21:23:45.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T22:23:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119179021699449127"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119179021699449127",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1858,
+          "like_count": 26,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "赚钱好快乐，昨天我倒卖商品赚了好多Money。我把拼多多上三块五块的小商品卖去了小红书，真有好多人买。哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈，那个商品我定价五十九点九元。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119434555107230044",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 496,
+          "following_count": 447,
+          "like_count": 12218,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 2740
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-14T13:48:37.000Z",
+        "description": "Radical feminism｜三争三反｜7b7t\n反LGBT彩虹｜反粉红｜反孝（喜爱爆金币）｜反生育（不管是谁都不能生）\n因为我现在还没有S过谁，所以贱驴畜和贱蝻畜都必须要跪地感谢我的不S之恩，并且贱驴畜和贱蝻畜要立刻紫砂以表谢意。",
+        "id": "1867929641538736128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119428994261291495",
+        "name": "Skylar",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1867929641538736128/1787376689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091035500794740736/gMu7ziI-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 31,
+          "like_count": 215,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 133
+        },
+        "url": "",
+        "username": "Skylar10921",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

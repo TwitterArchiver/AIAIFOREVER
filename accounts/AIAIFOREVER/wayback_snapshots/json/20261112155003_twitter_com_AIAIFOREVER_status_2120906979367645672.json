@@ -1,0 +1,426 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120746669646184448",
+        "3_2120746724939726848",
+        "3_2120746755688128512",
+        "3_2120746791977279488"
+      ],
+      "media_source_tweet_id": [
+        "2120746976849568127",
+        "2120746976849568127",
+        "2120746976849568127",
+        "2120746976849568127"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "conversation_id": "2120906979367645672",
+    "created_at": "2026-11-12T15:50:03.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T16:50:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120906979367645672"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2002201786518810624",
+          "start": 3,
+          "username": "L574222968147"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uF3sYkrmSq",
+          "end": 77,
+          "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+          "media_key": "3_2120746669646184448",
+          "start": 54,
+          "url": "https://t.co/uF3sYkrmSq"
+        },
+        {
+          "display_url": "pic.x.com/uF3sYkrmSq",
+          "end": 77,
+          "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+          "media_key": "3_2120746724939726848",
+          "start": 54,
+          "url": "https://t.co/uF3sYkrmSq"
+        },
+        {
+          "display_url": "pic.x.com/uF3sYkrmSq",
+          "end": 77,
+          "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+          "media_key": "3_2120746755688128512",
+          "start": 54,
+          "url": "https://t.co/uF3sYkrmSq"
+        },
+        {
+          "display_url": "pic.x.com/uF3sYkrmSq",
+          "end": 77,
+          "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+          "media_key": "3_2120746791977279488",
+          "start": 54,
+          "url": "https://t.co/uF3sYkrmSq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120906979367645672",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120746669646184448"
+      },
+      {
+        "media_key": "3_2120746724939726848"
+      },
+      {
+        "media_key": "3_2120746755688128512"
+      },
+      {
+        "media_key": "3_2120746791977279488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120746976849568127",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @L574222968147: 薄肌人必看的减脂小妙招\n\n实测非常有效，本人体脂率从20到降到了13 https://t.co/uF3sYkrmSq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 444,
+        "media_key": "3_2120746669646184448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW5n3B7agAAw1wA.png",
+        "width": 690
+      },
+      {
+        "height": 291,
+        "media_key": "3_2120746724939726848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW5n6P6bAAAdoHn.png",
+        "width": 690
+      },
+      {
+        "height": 508,
+        "media_key": "3_2120746755688128512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW5n8CdaYAADC9p.png",
+        "width": 690
+      },
+      {
+        "height": 525,
+        "media_key": "3_2120746791977279488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW5n-Jpa4AAbnKq.png",
+        "width": 690
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120746669646184448",
+            "3_2120746724939726848",
+            "3_2120746755688128512",
+            "3_2120746791977279488"
+          ],
+          "media_source_tweet_id": [
+            "2120746976849568127",
+            "2120746976849568127",
+            "2120746976849568127",
+            "2120746976849568127"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "conversation_id": "2120906979367645672",
+        "created_at": "2026-11-12T15:50:03.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:50:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120906979367645672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2002201786518810624",
+              "start": 3,
+              "username": "L574222968147"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 77,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746669646184448",
+              "start": 54,
+              "url": "https://t.co/uF3sYkrmSq"
+            },
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 77,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746724939726848",
+              "start": 54,
+              "url": "https://t.co/uF3sYkrmSq"
+            },
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 77,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746755688128512",
+              "start": 54,
+              "url": "https://t.co/uF3sYkrmSq"
+            },
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 77,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746791977279488",
+              "start": 54,
+              "url": "https://t.co/uF3sYkrmSq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120906979367645672",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120746669646184448"
+          },
+          {
+            "media_key": "3_2120746724939726848"
+          },
+          {
+            "media_key": "3_2120746755688128512"
+          },
+          {
+            "media_key": "3_2120746791977279488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120746976849568127",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @L574222968147: 薄肌人必看的减脂小妙招\n\n实测非常有效，本人体脂率从20到降到了13 https://t.co/uF3sYkrmSq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120746669646184448",
+            "3_2120746724939726848",
+            "3_2120746755688128512",
+            "3_2120746791977279488"
+          ]
+        },
+        "author_id": "2002201786518810624",
+        "conversation_id": "2120746976849568127",
+        "created_at": "2026-11-12T05:14:15.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T06:14:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120746976849568127"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 58,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746669646184448",
+              "start": 35,
+              "url": "https://t.co/uF3sYkrmSq"
+            },
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 58,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746724939726848",
+              "start": 35,
+              "url": "https://t.co/uF3sYkrmSq"
+            },
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 58,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746755688128512",
+              "start": 35,
+              "url": "https://t.co/uF3sYkrmSq"
+            },
+            {
+              "display_url": "pic.x.com/uF3sYkrmSq",
+              "end": 58,
+              "expanded_url": "https://x.com/L574222968147/status/2120746976849568127/photo/1",
+              "media_key": "3_2120746791977279488",
+              "start": 35,
+              "url": "https://t.co/uF3sYkrmSq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120746976849568127",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120746669646184448"
+          },
+          {
+            "media_key": "3_2120746724939726848"
+          },
+          {
+            "media_key": "3_2120746755688128512"
+          },
+          {
+            "media_key": "3_2120746791977279488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 159,
+          "impression_count": 104274,
+          "like_count": 322,
+          "quote_count": 1,
+          "reply_count": 33,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "薄肌人必看的减脂小妙招\n\n实测非常有效，本人体脂率从20到降到了13 https://t.co/uF3sYkrmSq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120906979367645672",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 466,
+          "like_count": 12380,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2798
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-20T02:18:12.000Z",
+        "description": "04毕业｜AI行业先驱者\n国内漫剧头部经营者\n加油遇见更好的自己\n关注我，每日提升你的认知",
+        "id": "2002201786518810624",
+        "is_identity_verified": false,
+        "location": "中国香港",
+        "most_recent_tweet_id": "2120896242352116161",
+        "name": "努力的L先生",
+        "pinned_tweet_id": "2119696828694475073",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116737573959987200/0OfZALV1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3140,
+          "following_count": 2743,
+          "like_count": 6788,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 2451
+        },
+        "url": "",
+        "username": "L574222968147",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

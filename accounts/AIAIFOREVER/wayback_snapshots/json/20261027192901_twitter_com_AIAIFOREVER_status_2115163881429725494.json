@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2115163881429725494",
+    "created_at": "2026-10-27T19:29:01.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T20:29:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115163881429725494"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1503621214551494657",
+          "start": 3,
+          "username": "zrktoin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115163881429725494",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115153783873503248",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zrktoin: 幻想未来真爽啊。我每天就靠着这个幻想未来当醋蘸我生活的馍吃啊\n好可怜。获取快乐的方式居然是靠幻想以后怎样怎样，简直像做白日梦\n什么时候我想要的未来才能来呢。爱好不灭啊，爱好从来没有在我这里灭过，只是被压制了。被我要做的正事给优先了。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2115163881429725494",
+        "created_at": "2026-10-27T19:29:01.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T20:29:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115163881429725494"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1503621214551494657",
+              "start": 3,
+              "username": "zrktoin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115163881429725494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115153783873503248",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zrktoin: 幻想未来真爽啊。我每天就靠着这个幻想未来当醋蘸我生活的馍吃啊\n好可怜。获取快乐的方式居然是靠幻想以后怎样怎样，简直像做白日梦\n什么时候我想要的未来才能来呢。爱好不灭啊，爱好从来没有在我这里灭过，只是被压制了。被我要做的正事给优先了。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1503621214551494657",
+        "conversation_id": "2115153783873503248",
+        "created_at": "2026-10-27T18:48:54.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:48:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115153783873503248"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115153783873503248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "幻想未来真爽啊。我每天就靠着这个幻想未来当醋蘸我生活的馍吃啊\n好可怜。获取快乐的方式居然是靠幻想以后怎样怎样，简直像做白日梦\n什么时候我想要的未来才能来呢。爱好不灭啊，爱好从来没有在我这里灭过，只是被压制了。被我要做的正事给优先了。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115163881429725494",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 435,
+          "like_count": 11849,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2656
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-15T06:39:15.000Z",
+        "description": "精神状态时好时坏     \n推文内容为日常生活内心os，想到什么说什么\n纯负能   喋喋不休者  每日输出一大堆废话者   发推频率与抑郁程度正相关\n如果有人被我吵到那么很抱歉。取关随意\n\n人生长恨\n回憶錄",
+        "id": "1503621214551494657",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115158253940420630",
+        "name": "鸿泥",
+        "pinned_tweet_id": "2070742770583777763",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1503621214551494657/1655493476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1537877358685741056/Kf691MgU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 93,
+          "following_count": 418,
+          "like_count": 13300,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 4949
+        },
+        "url": "",
+        "username": "zrktoin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

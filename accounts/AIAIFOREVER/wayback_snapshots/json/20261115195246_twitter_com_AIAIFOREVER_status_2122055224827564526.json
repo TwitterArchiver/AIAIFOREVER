@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2122055224827564526",
+    "created_at": "2026-11-15T19:52:46.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T20:52:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122055224827564526"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sedat6d/status…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/sedat6d/status/2121392625206898688",
+          "start": 29,
+          "url": "https://t.co/8xdN6rzIp6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122055224827564526",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121392625206898688",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真的很讨厌那些因为不喝酒或不吸毒就觉得自己高人一等的人 https://t.co/8xdN6rzIp6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2122055224827564526",
+        "created_at": "2026-11-15T19:52:46.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T20:52:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122055224827564526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sedat6d/status…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/sedat6d/status/2121392625206898688",
+              "start": 29,
+              "url": "https://t.co/8xdN6rzIp6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122055224827564526",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121392625206898688",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真的很讨厌那些因为不喝酒或不吸毒就觉得自己高人一等的人 https://t.co/8xdN6rzIp6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040158720018014208",
+        "conversation_id": "2121392625206898688",
+        "created_at": "2026-11-13T23:59:50.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T00:59:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121392625206898688"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121392625206898688",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 627,
+          "impression_count": 3040789,
+          "like_count": 4723,
+          "quote_count": 1310,
+          "reply_count": 998,
+          "retweet_count": 426
+        },
+        "reply_settings": "following",
+        "text": "me caen tan mal los que se creen superiores por no tomar o drogarse"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122055224827564526",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 563,
+          "following_count": 468,
+          "like_count": 12478,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2828
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-03T20:05:31.000Z",
+        "description": "mmmnose,,, publicó lo k pienso,,,",
+        "id": "2040158720018014208",
+        "is_identity_verified": false,
+        "location": "en ketiapina",
+        "most_recent_tweet_id": "2122028491507925036",
+        "name": "haze",
+        "pinned_tweet_id": "2114481140459573651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040158720018014208/1791324776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121389272234123264/d9Xj7Ejl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 305,
+          "like_count": 21199,
+          "listed_count": 10,
+          "media_count": 271,
+          "tweet_count": 3021
+        },
+        "url": "",
+        "username": "sedat6d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

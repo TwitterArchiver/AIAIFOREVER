@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2117074907997798719",
+    "created_at": "2026-11-02T02:02:46.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T03:02:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117074907997798719"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Sjoker3721/sta…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/Sjoker3721/status/2116771391748112478",
+          "start": 15,
+          "url": "https://t.co/DpBFucxacc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117074907997798719",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116771391748112478",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我他妈看哭了啊好绝望好想重开 https://t.co/DpBFucxacc"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2117074907997798719",
+        "created_at": "2026-11-02T02:02:46.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T03:02:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117074907997798719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sjoker3721/sta…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/Sjoker3721/status/2116771391748112478",
+              "start": 15,
+              "url": "https://t.co/DpBFucxacc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117074907997798719",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116771391748112478",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我他妈看哭了啊好绝望好想重开 https://t.co/DpBFucxacc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1262632017167966210",
+        "conversation_id": "2116771391748112478",
+        "created_at": "2026-11-01T05:56:42.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T06:56:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116771391748112478"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116771391748112478",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我的熟人和同事，听说我都40岁了我父母依然时不时地给我转账，给我钱花，都特别震惊，尤其是贫困的广东籍同事，仿佛是什么了不得的大事，不停跟我说他上大学家里都不给他钱，18岁以后没花过父母的钱之类的，我想说这有什么好骄傲的啊？你爸妈不给你钱是因为他们没钱啊，我爸妈有钱，且只有我一个孩子，不给我钱给谁？我的那个悉大小同学毕业之后玩了两年半485到期了不是回国了吗，我今天问她回去了怎么样，准备考公了没有，她说她在烫头发，刚刚做了指甲，之前去上海看演唱会，现在的首要任务是恶补一些国内年轻人的潮流知识，再买点潮牌。我刚想说你也28了不想着规划一下自己的前途，在家这么大规模啃老怎么能行，转念一想，人家爹妈都没说什么轮不到我逼逼，我可不是那个贫困的广东籍同事，我能理解不差钱的家庭对独生子女的包容和托举。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 11827,
+          "like_count": 84,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我的熟人和同事，听说我都40岁了我父母依然时不时地给我转账，给我钱花，都特别震惊，尤其是贫困的广东籍同事，仿佛是什么了不得的大事，不停跟我说他上大学家里都不给他钱，18岁以后没花过父母的钱之类的，我想说这有什么好骄傲的啊？你爸妈不给你钱是因为他们没钱啊，我爸妈有钱，且只有我一个孩子，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117074907997798719",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 494,
+          "following_count": 438,
+          "like_count": 12040,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2690
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-19T06:31:56.000Z",
+        "description": "中共中央国务院,辽宁省委东兴县,龙泉山庄药膳部,主管经理李宝库。",
+        "id": "1262632017167966210",
+        "is_identity_verified": false,
+        "location": "Sydney",
+        "most_recent_tweet_id": "2117054924643270791",
+        "name": "小饼儿钱来💰",
+        "pinned_tweet_id": "2037040058692493366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1262632017167966210/1714114643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1911946778330423297/0rQaT-nG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12360,
+          "following_count": 147,
+          "like_count": 14228,
+          "listed_count": 57,
+          "media_count": 1264,
+          "tweet_count": 19873
+        },
+        "url": "",
+        "username": "Sjoker3721",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

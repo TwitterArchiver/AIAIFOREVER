@@ -1,0 +1,498 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10041302998",
+          "name": "ラブライブ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2122004228256497713",
+    "created_at": "2026-11-15T16:30:07.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T17:30:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122004228256497713"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 34,
+          "start": 16,
+          "tag": "15thラブライブフェス_Day1"
+        },
+        {
+          "end": 54,
+          "start": 50,
+          "tag": "μʼs"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "908617697033822208",
+          "start": 3,
+          "username": "nittaemi85"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122004228256497713",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10235
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121609983762854340",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nittaemi85: #15thラブライブフェス_Day1\nありがとうございました🍓✨\n\n#μʼs そして「ラブライブ！」\n15年、それ以上を一緒に過ごしてきた...大好きで、心から大切な宝物です🩷\n\n明日も最高の日にしましょう！\nみんなの声、たくさん聴かせてね🫶…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2121609978075369472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXF5CMcbUAAYv4O.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10041302998",
+              "name": "ラブライブ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2122004228256497713",
+        "created_at": "2026-11-15T16:30:07.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T17:30:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122004228256497713"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 16,
+              "tag": "15thラブライブフェス_Day1"
+            },
+            {
+              "end": 54,
+              "start": 50,
+              "tag": "μʼs"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "908617697033822208",
+              "start": 3,
+              "username": "nittaemi85"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122004228256497713",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10235
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121609983762854340",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nittaemi85: #15thラブライブフェス_Day1\nありがとうございました🍓✨\n\n#μʼs そして「ラブライブ！」\n15年、それ以上を一緒に過ごしてきた...大好きで、心から大切な宝物です🩷\n\n明日も最高の日にしましょう！\nみんなの声、たくさん聴かせてね🫶…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121609978075369472"
+          ]
+        },
+        "author_id": "908617697033822208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10041302998",
+              "name": "ラブライブ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2121609983762854340",
+        "created_at": "2026-11-14T14:23:32.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:23:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121609983762854340"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 0,
+              "tag": "15thラブライブフェス_Day1"
+            },
+            {
+              "end": 38,
+              "start": 34,
+              "tag": "μʼs"
+            },
+            {
+              "end": 132,
+              "start": 123,
+              "tag": "lovelive"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/t4Yl90Lsng",
+              "end": 156,
+              "expanded_url": "https://x.com/nittaemi85/status/2121609983762854340/photo/1",
+              "media_key": "3_2121609978075369472",
+              "start": 133,
+              "url": "https://t.co/t4Yl90Lsng"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121609983762854340",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121609978075369472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1748,
+          "impression_count": 967156,
+          "like_count": 39732,
+          "quote_count": 741,
+          "reply_count": 212,
+          "retweet_count": 10235
+        },
+        "reply_settings": "everyone",
+        "text": "#15thラブライブフェス_Day1\nありがとうございました🍓✨\n\n#μʼs そして「ラブライブ！」\n15年、それ以上を一緒に過ごしてきた...大好きで、心から大切な宝物です🩷\n\n明日も最高の日にしましょう！\nみんなの声、たくさん聴かせてね🫶\n\n#lovelive https://t.co/t4Yl90Lsng"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122004228256497713",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 561,
+          "following_count": 466,
+          "like_count": 12448,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2819
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-15T09:05:15.000Z",
+        "description": "新田恵海＊声の仕事を中心に、なんでも屋さん。長野県長野市出身。マイペースなB型です。アルクマ応援隊🍎 生き物と食べ物が好きです🦖お問い合わせ・お仕事のご依頼は info@sr-p.jp へ✉️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "emi-nitta.net",
+                "end": 23,
+                "expanded_url": "https://emi-nitta.net",
+                "start": 0,
+                "url": "https://t.co/7g4f7CAJOb"
+              }
+            ]
+          }
+        },
+        "id": "908617697033822208",
+        "is_identity_verified": false,
+        "location": "お手紙など→東京都新宿区新宿2-8-1 新宿セブンビル505",
+        "most_recent_tweet_id": "2121963339832287522",
+        "name": "新田 恵海 / Emi Nitta",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/908617697033822208/1689861284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114252205939449857/iHTnwUH1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 205888,
+          "following_count": 1250,
+          "like_count": 12778,
+          "listed_count": 4175,
+          "media_count": 3427,
+          "tweet_count": 24921
+        },
+        "url": "https://t.co/7g4f7CAJOb",
+        "username": "nittaemi85",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

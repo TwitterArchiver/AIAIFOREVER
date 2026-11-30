@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2112780260311961649",
+    "created_at": "2026-10-21T05:37:22.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T06:37:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112780260311961649"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/2_haru_ovo/sta…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/2_haru_ovo/status/2112570718131281973",
+          "start": 9,
+          "url": "https://t.co/ihoilzljpQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112780260311961649",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112570718131281973",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "讨厌工厂流水线人 https://t.co/ihoilzljpQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2112780260311961649",
+        "created_at": "2026-10-21T05:37:22.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T06:37:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112780260311961649"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/2_haru_ovo/sta…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/2_haru_ovo/status/2112570718131281973",
+              "start": 9,
+              "url": "https://t.co/ihoilzljpQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112780260311961649",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112570718131281973",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "讨厌工厂流水线人 https://t.co/ihoilzljpQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082842023049216000",
+        "conversation_id": "2112570718131281973",
+        "created_at": "2026-10-20T15:44:43.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:44:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112570718131281973"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112570718131281973",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1993,
+          "like_count": 43,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我不喜欢阳光女高女大的原因是我无法接受的审美被她们强制单一化 当我提及我喜欢的东西时 我也会尊重其他人的审美和品味 我也喜欢别人尊重我 而不是我捏妈画个妆 女高们说你这个太吓人了不适合你你怎么会喜欢这种东西。滚。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n我是女地偶癡\n我喜歡長發男\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112780260311961649",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 477,
+          "following_count": 435,
+          "like_count": 11598,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 2609
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T14:54:13.000Z",
+        "description": "=haru小椿 备用@3_haru_ovo\nメンへラ 双相 惨圈妹  精神状态低下 \n🚪30纯绿好友位 口令 赞赏码打钱和互fo以外的dm🚫 不接线下非绿半绿任何别问我了\nthe best @tuantuan_oxo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "3_haru_ovo"
+              },
+              {
+                "end": 108,
+                "start": 95,
+                "username": "tuantuan_oxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/haruru66875",
+                "end": 23,
+                "expanded_url": "https://ngl.link/haruru66875",
+                "start": 0,
+                "url": "https://t.co/bqC9cQ2lgD"
+              }
+            ]
+          }
+        },
+        "id": "2082842023049216000",
+        "is_identity_verified": false,
+        "location": "长期接塔罗 20一问200包月 需要请dm",
+        "most_recent_tweet_id": "2112763259191534057",
+        "name": "未成椿",
+        "pinned_tweet_id": "2109518650285932705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082842023049216000/1790053886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112182610696994816/_7d3ygVv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 114,
+          "like_count": 604,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 966
+        },
+        "url": "https://t.co/bqC9cQ2lgD",
+        "username": "2_haru_ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

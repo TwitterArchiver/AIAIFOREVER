@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2124517716258181233",
+    "created_at": "2026-11-22T14:57:49.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:57:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124517716258181233"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Hina_Youmiya/s…",
+          "end": 126,
+          "expanded_url": "https://twitter.com/Hina_Youmiya/status/2124465521005633582",
+          "start": 103,
+          "url": "https://t.co/cuiaAYTd52"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124517716258181233",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124465521005633582",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "已经要活动五年了吗，，真的是很难想象啊！！！！想到第一次live的迷星叫，真正意义上mygo第一首歌，好多感慨，，，不过五年就10th了，这就是乐队的神力了吗（笑，想到你虹明年才8th，不知大鼓队员何看法 https://t.co/cuiaAYTd52"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2124517716258181233",
+        "created_at": "2026-11-22T14:57:49.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:57:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124517716258181233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Hina_Youmiya/s…",
+              "end": 126,
+              "expanded_url": "https://twitter.com/Hina_Youmiya/status/2124465521005633582",
+              "start": 103,
+              "url": "https://t.co/cuiaAYTd52"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124517716258181233",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124465521005633582",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "已经要活动五年了吗，，真的是很难想象啊！！！！想到第一次live的迷星叫，真正意义上mygo第一首歌，好多感慨，，，不过五年就10th了，这就是乐队的神力了吗（笑，想到你虹明年才8th，不知大鼓队员何看法 https://t.co/cuiaAYTd52"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476931325646884879",
+        "conversation_id": "2124465521005633582",
+        "created_at": "2026-11-22T11:30:25.000Z",
+        "display_text_range": [
+          0,
+          173
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:30:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124465521005633582"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 173,
+              "start": 168,
+              "tag": "MyGO"
+            }
+          ],
+          "urls": [
+            {
+              "description": "BanG Dream!（バンドリ！）公式サイト。ライブ/イベントの一覧。",
+              "display_url": "bang-dream.com/events/mygo_10…",
+              "end": 106,
+              "expanded_url": "https://bang-dream.com/events/mygo_10th/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124465324921896961/Qdg52IOi?format=jpg&name=orig",
+                  "width": 943
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124465324921896961/Qdg52IOi?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 83,
+              "status": 200,
+              "title": "MyGO!!!!! 10th LIVE「僕たちのいまを越えて」 | ライブ•イベント | BanG Dream!（バンドリ！）公式サイト",
+              "unwound_url": "https://bang-dream.com/events/mygo_10th/",
+              "url": "https://t.co/ZUVSBVEXSA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124465521005633582",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 47342,
+          "like_count": 2429,
+          "quote_count": 10,
+          "reply_count": 67,
+          "retweet_count": 440
+        },
+        "reply_settings": "everyone",
+        "text": "【出演情報】\n\nMyGO!!!!! 10th LIVE\n『僕たちのいまを越えて』\n燈役として出演させていただきます。\n\n日程┊︎2027年4月29日・30日\n詳細┊︎https://t.co/ZUVSBVEXSA\n\n活動開始5周年の記念ライブ\nどんな景色がひろがり\nどんな気持ちが溢れるのか\nよろしければご覧いただけますと幸いです✨\n\n#MyGO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124517716258181233",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 568,
+          "following_count": 471,
+          "like_count": 12527,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 2894
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-31T15:00:49.000Z",
+        "description": "青二プロダクション新人声優の羊宮妃那（ようみやひな）です！いつもあたたかい応援本当にありがとうございます。そんな皆さんの明日が、幸せな日でありますように。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "aoni.co.jp/search/yomiya-…",
+                "end": 23,
+                "expanded_url": "https://www.aoni.co.jp/search/yomiya-hina.html",
+                "start": 0,
+                "url": "https://t.co/Jf7D3eWRie"
+              }
+            ]
+          }
+        },
+        "id": "1476931325646884879",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124465521005633582",
+        "name": "羊宮妃那",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476931325646884879/1640962955",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1476931410430619655/YmfCuXt4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 261161,
+          "following_count": 323,
+          "like_count": 1934,
+          "listed_count": 1821,
+          "media_count": 218,
+          "tweet_count": 1547
+        },
+        "url": "https://t.co/Jf7D3eWRie",
+        "username": "Hina_Youmiya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

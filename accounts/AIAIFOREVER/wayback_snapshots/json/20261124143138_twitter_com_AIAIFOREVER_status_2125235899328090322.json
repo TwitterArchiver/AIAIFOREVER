@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2125149259964330420",
+    "created_at": "2026-11-24T14:31:38.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:31:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125235899328090322"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2071048854594891776",
+          "start": 0,
+          "username": "yoshiakira24"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125235899328090322",
+    "in_reply_to_user_id": "2071048854594891776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125149259964330420",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yoshiakira24 你原来是恋推吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2125149224711094272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4L9dmaAAAPO2O.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2125149234286788608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4L-BRbgAAkkcT.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2125149244244000768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4L-mXagAA7AHx.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2125149252418727936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4L_E0a8AA5GdL.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2125149259964330420",
+        "created_at": "2026-11-24T14:31:38.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:31:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125235899328090322"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2071048854594891776",
+              "start": 0,
+              "username": "yoshiakira24"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125235899328090322",
+        "in_reply_to_user_id": "2071048854594891776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125149259964330420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yoshiakira24 你原来是恋推吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125149224711094272",
+            "3_2125149234286788608",
+            "3_2125149244244000768",
+            "3_2125149252418727936"
+          ]
+        },
+        "author_id": "2071048854594891776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125149259964330420",
+        "created_at": "2026-11-24T08:47:21.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:47:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125149259964330420"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 16,
+              "tag": "葉月恋生誕祭2026"
+            },
+            {
+              "end": 40,
+              "start": 29,
+              "tag": "葉月恋誕生祭2026"
+            },
+            {
+              "end": 45,
+              "start": 41,
+              "tag": "葉月恋"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Icwc8NuMmD",
+              "end": 69,
+              "expanded_url": "https://x.com/yoshiakira24/status/2125149259964330420/photo/1",
+              "media_key": "3_2125149224711094272",
+              "start": 46,
+              "url": "https://t.co/Icwc8NuMmD"
+            },
+            {
+              "display_url": "pic.x.com/Icwc8NuMmD",
+              "end": 69,
+              "expanded_url": "https://x.com/yoshiakira24/status/2125149259964330420/photo/2",
+              "media_key": "3_2125149234286788608",
+              "start": 46,
+              "url": "https://t.co/Icwc8NuMmD"
+            },
+            {
+              "display_url": "pic.x.com/Icwc8NuMmD",
+              "end": 69,
+              "expanded_url": "https://x.com/yoshiakira24/status/2125149259964330420/photo/3",
+              "media_key": "3_2125149244244000768",
+              "start": 46,
+              "url": "https://t.co/Icwc8NuMmD"
+            },
+            {
+              "display_url": "pic.x.com/Icwc8NuMmD",
+              "end": 69,
+              "expanded_url": "https://x.com/yoshiakira24/status/2125149259964330420/photo/4",
+              "media_key": "3_2125149252418727936",
+              "start": 46,
+              "url": "https://t.co/Icwc8NuMmD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125149259964330420",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125149224711094272"
+          },
+          {
+            "media_key": "3_2125149234286788608"
+          },
+          {
+            "media_key": "3_2125149244244000768"
+          },
+          {
+            "media_key": "3_2125149252418727936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 185,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "恋ちゃんお誕生日おめでとう〜🎂\n#葉月恋生誕祭2026 \n#葉月恋誕生祭2026\n#葉月恋 https://t.co/Icwc8NuMmD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125235899328090322",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 470,
+          "like_count": 12773,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 2933
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-28T01:52:55.000Z",
+        "description": "この世をば 我が世とぞ思ふ 望月の 欠けたること無しと思へば\n飞舞教师躺平中 IP郑州\nhttps://t.co/sPymzQjaEb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kanan35438",
+                "end": 67,
+                "expanded_url": "https://ngl.link/kanan35438",
+                "start": 44,
+                "url": "https://t.co/sPymzQjaEb"
+              }
+            ]
+          }
+        },
+        "id": "2071048854594891776",
+        "is_identity_verified": false,
+        "location": "伊谢尔伦共和政府",
+        "most_recent_tweet_id": "2125199645244830055",
+        "name": "義詮Kanan",
+        "pinned_tweet_id": "2094667999966003447",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071048854594891776/1785733663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084144156000366592/KSFv4Ylo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 1496,
+          "like_count": 2288,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 693
+        },
+        "url": "",
+        "username": "yoshiakira24",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

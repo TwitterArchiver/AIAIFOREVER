@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2118909358545514609",
+    "created_at": "2026-11-07T03:32:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T04:32:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118909358545514609"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2079190862861312000",
+          "start": 3,
+          "username": "doggyi_2026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118909358545514609",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118750462522298690",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @doggyi_2026: 在推特，一个人一旦销号，就再也点不进他的个人主页，也找不到他发的任何一句话，就好像这个人从来没有存在过。但如果你和他发过私信，你们的对话框和历史记录却会被保留，并且仍然可以继续发，不会有任何系统提示阻止你。只不过发出去的话永远是已发送，再也不会…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2118909358545514609",
+        "created_at": "2026-11-07T03:32:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T04:32:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118909358545514609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2079190862861312000",
+              "start": 3,
+              "username": "doggyi_2026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118909358545514609",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118750462522298690",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @doggyi_2026: 在推特，一个人一旦销号，就再也点不进他的个人主页，也找不到他发的任何一句话，就好像这个人从来没有存在过。但如果你和他发过私信，你们的对话框和历史记录却会被保留，并且仍然可以继续发，不会有任何系统提示阻止你。只不过发出去的话永远是已发送，再也不会…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079190862861312000",
+        "conversation_id": "2118750462522298690",
+        "created_at": "2026-11-06T17:00:49.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:00:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118750462522298690"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118750462522298690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 11626,
+          "like_count": 262,
+          "quote_count": 5,
+          "reply_count": 17,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "在推特，一个人一旦销号，就再也点不进他的个人主页，也找不到他发的任何一句话，就好像这个人从来没有存在过。但如果你和他发过私信，你们的对话框和历史记录却会被保留，并且仍然可以继续发，不会有任何系统提示阻止你。只不过发出去的话永远是已发送，再也不会被已读了。这个人永远不会再出现了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118909358545514609",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 499,
+          "following_count": 447,
+          "like_count": 12204,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 2727
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-20T13:07:10.000Z",
+        "description": "有主有男友/欢迎交友，但不保证回应质量/礼貌用语，平等沟通，发私信时请不要把我当成小动物/不看裸照，不发任何照片",
+        "id": "2079190862861312000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118902013454893093",
+        "name": "⪩. .⪨",
+        "pinned_tweet_id": "2117859323434910206",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079190862861312000/1786885073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088869860822380544/hLL8dB29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 59,
+          "like_count": 84,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 1202
+        },
+        "url": "",
+        "username": "doggyi_2026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

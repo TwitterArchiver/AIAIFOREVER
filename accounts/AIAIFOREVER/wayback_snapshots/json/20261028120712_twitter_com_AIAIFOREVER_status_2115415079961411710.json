@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2115415079961411710",
+    "created_at": "2026-10-28T12:07:12.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T13:07:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115415079961411710"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1697913281816432640",
+          "start": 3,
+          "username": "kiligulyanov"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115415079961411710",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 113
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115128246878839152",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kiligulyanov: 他妈的这是我玩推特这么多年笑的最开心的一天，全世界人民用各种语言在我的tl上乳腊，真世界人民大团结万岁了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2115415079961411710",
+        "created_at": "2026-10-28T12:07:12.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:07:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115415079961411710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1697913281816432640",
+              "start": 3,
+              "username": "kiligulyanov"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115415079961411710",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 113
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115128246878839152",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kiligulyanov: 他妈的这是我玩推特这么多年笑的最开心的一天，全世界人民用各种语言在我的tl上乳腊，真世界人民大团结万岁了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1697913281816432640",
+        "conversation_id": "2115128246878839152",
+        "created_at": "2026-10-27T17:07:25.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T18:07:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115128246878839152"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115128246878839152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 70494,
+          "like_count": 3368,
+          "quote_count": 9,
+          "reply_count": 83,
+          "retweet_count": 113
+        },
+        "reply_settings": "everyone",
+        "text": "他妈的这是我玩推特这么多年笑的最开心的一天，全世界人民用各种语言在我的tl上乳腊，真世界人民大团结万岁了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115415079961411710",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2094709137456472271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 490,
+          "following_count": 434,
+          "like_count": 11868,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2660
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-02T10:04:17.000Z",
+        "description": "爱征服一切，让我们屈服于爱吧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kiligulyanov",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kiligulyanov",
+                "start": 0,
+                "url": "https://t.co/SWcTzxvJOn"
+              }
+            ]
+          }
+        },
+        "id": "1697913281816432640",
+        "is_identity_verified": false,
+        "location": "梦境的地方",
+        "most_recent_tweet_id": "2115382553159114825",
+        "name": "Kilig",
+        "pinned_tweet_id": "1797459378897068324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1697913281816432640/1734420223",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1874127554749358085/H_nHRR6x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3487,
+          "following_count": 1594,
+          "like_count": 30585,
+          "listed_count": 20,
+          "media_count": 1740,
+          "tweet_count": 11968
+        },
+        "url": "https://t.co/SWcTzxvJOn",
+        "username": "kiligulyanov",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

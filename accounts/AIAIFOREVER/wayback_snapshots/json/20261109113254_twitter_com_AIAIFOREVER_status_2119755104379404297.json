@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119755042890866689",
+        "3_2119755042874114048"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "conversation_id": "2119755104379404297",
+    "created_at": "2026-11-09T11:32:54.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T12:32:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119755104379404297"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Lw14JXHryR",
+          "end": 48,
+          "expanded_url": "https://x.com/AIAIFOREVER/status/2119755104379404297/photo/1",
+          "media_key": "3_2119755042890866689",
+          "start": 25,
+          "url": "https://t.co/Lw14JXHryR"
+        },
+        {
+          "display_url": "pic.x.com/Lw14JXHryR",
+          "end": 48,
+          "expanded_url": "https://x.com/AIAIFOREVER/status/2119755104379404297/photo/1",
+          "media_key": "3_2119755042874114048",
+          "start": 25,
+          "url": "https://t.co/Lw14JXHryR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119755104379404297",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119755042890866689"
+      },
+      {
+        "media_key": "3_2119755042874114048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我只看到一群很闹麻的lmp，，到底谁想蹭你们热度 https://t.co/Lw14JXHryR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119755042890866689",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrh-wZaYAEdVvI.jpg",
+        "width": 917
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119755042874114048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrh-wVawAAhfdR.jpg",
+        "width": 917
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119755042890866689",
+            "3_2119755042874114048"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "conversation_id": "2119755104379404297",
+        "created_at": "2026-11-09T11:32:54.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:32:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119755104379404297"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Lw14JXHryR",
+              "end": 48,
+              "expanded_url": "https://x.com/AIAIFOREVER/status/2119755104379404297/photo/1",
+              "media_key": "3_2119755042890866689",
+              "start": 25,
+              "url": "https://t.co/Lw14JXHryR"
+            },
+            {
+              "display_url": "pic.x.com/Lw14JXHryR",
+              "end": 48,
+              "expanded_url": "https://x.com/AIAIFOREVER/status/2119755104379404297/photo/1",
+              "media_key": "3_2119755042874114048",
+              "start": 25,
+              "url": "https://t.co/Lw14JXHryR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119755104379404297",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119755042890866689"
+          },
+          {
+            "media_key": "3_2119755042874114048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我只看到一群很闹麻的lmp，，到底谁想蹭你们热度 https://t.co/Lw14JXHryR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119755104379404297",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 530,
+          "following_count": 457,
+          "like_count": 12295,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2769
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

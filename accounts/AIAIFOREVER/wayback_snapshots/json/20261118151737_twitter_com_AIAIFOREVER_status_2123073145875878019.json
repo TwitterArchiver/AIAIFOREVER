@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2123073145875878019",
+    "created_at": "2026-11-18T15:17:37.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T16:17:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123073145875878019"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/DUBIANCHEOVO/s…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/DUBIANCHEOVO/status/2122908166635811040",
+          "start": 10,
+          "url": "https://t.co/n26FZgzfw7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123073145875878019",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122908166635811040",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看的我想jump了 https://t.co/n26FZgzfw7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2123073145875878019",
+        "created_at": "2026-11-18T15:17:37.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:17:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123073145875878019"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DUBIANCHEOVO/s…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/DUBIANCHEOVO/status/2122908166635811040",
+              "start": 10,
+              "url": "https://t.co/n26FZgzfw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123073145875878019",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122908166635811040",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看的我想jump了 https://t.co/n26FZgzfw7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1938921175918485504",
+        "conversation_id": "2122908166635811040",
+        "created_at": "2026-11-18T04:22:03.000Z",
+        "display_text_range": [
+          0,
+          195
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T05:22:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122908166635811040"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122908166635811040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "清北本清北硕＞清北本华五硕＞清北本普9硕>华五本清北硕＞清北本211硕＞清北本＞华五本华五硕＞华五本普9硕＞华五本211硕>普9本清北硕>华五本>普9本华五硕＞普9本普9硕>211本清北硕＞普9本211硕>211本华五硕>211本普9硕＞211本211硕＞普9本双非硕>普9本>一本清北硕＞一本华五硕＞211本双非硕>211本＞二本清北硕＞二本华五硕>一本普9硕＞二本普9硕>一本211硕>二本211硕＞民办本985硕＞一本一本硕>一本二本硕>一本>民办本211硕＞二本一本硕＞二本二本硕＞民办本一本硕＞专升本985硕＞专升本211硕>二本>民办本二本硕＞专升本一本硕＞专升本二本硕＞民办本＞公办专升一本＞民办专升一本＞公办专升二本>民办专升二本>公办专升民办＞民办专升民办>公办专科>民办专科"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 76,
+          "impression_count": 83105,
+          "like_count": 288,
+          "quote_count": 16,
+          "reply_count": 69,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "清北本清北硕＞清北本华五硕＞清北本普9硕&gt;华五本清北硕＞清北本211硕＞清北本＞华五本华五硕＞华五本普9硕＞华五本211硕&gt;普9本清北硕&gt;华五本&gt;普9本华五硕＞普9本普9硕&gt;211本清北硕＞普9本211硕&gt;211本华五硕&gt;211本普9硕＞211本211硕＞普9本双非硕&gt;普9本&gt;一本清北硕＞一本华五硕＞211本双非硕&gt;211本＞二"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123073145875878019",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 562,
+          "following_count": 469,
+          "like_count": 12508,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 2858
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-28T11:23:38.000Z",
+        "description": "05艺术生 crypto  现象分析 深度思考 润学",
+        "id": "1938921175918485504",
+        "is_identity_verified": false,
+        "location": "Norway",
+        "most_recent_tweet_id": "2123072657247911976",
+        "name": "我需要一张绿卡",
+        "pinned_tweet_id": "2111730272811262042",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938921175918485504/1776778645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938921272978624512/kd5q0-B6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11955,
+          "following_count": 854,
+          "like_count": 4533,
+          "listed_count": 15,
+          "media_count": 336,
+          "tweet_count": 5266
+        },
+        "url": "",
+        "username": "DUBIANCHEOVO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

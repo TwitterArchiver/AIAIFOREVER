@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125461943960150016"
+      ],
+      "media_source_tweet_id": [
+        "2125461958472438115"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "conversation_id": "2125712679935660464",
+    "created_at": "2026-11-25T22:06:11.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T23:06:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125712679935660464"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2065049001528025088",
+          "start": 3,
+          "username": "ovocutey"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GYhMbGAdJM",
+          "end": 44,
+          "expanded_url": "https://x.com/ovocutey/status/2125461958472438115/photo/1",
+          "media_key": "3_2125461943960150016",
+          "start": 21,
+          "url": "https://t.co/GYhMbGAdJM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125712679935660464",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125461943960150016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 254
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125461958472438115",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovocutey: 只要你愿意。 https://t.co/GYhMbGAdJM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1342,
+        "media_key": "3_2125461943960150016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8oYHlbIAANa_t.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125461943960150016"
+          ],
+          "media_source_tweet_id": [
+            "2125461958472438115"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "conversation_id": "2125712679935660464",
+        "created_at": "2026-11-25T22:06:11.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T23:06:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125712679935660464"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2065049001528025088",
+              "start": 3,
+              "username": "ovocutey"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GYhMbGAdJM",
+              "end": 44,
+              "expanded_url": "https://x.com/ovocutey/status/2125461958472438115/photo/1",
+              "media_key": "3_2125461943960150016",
+              "start": 21,
+              "url": "https://t.co/GYhMbGAdJM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125712679935660464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125461943960150016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 254
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125461958472438115",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovocutey: 只要你愿意。 https://t.co/GYhMbGAdJM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125461943960150016"
+          ]
+        },
+        "author_id": "2065049001528025088",
+        "conversation_id": "2125461958472438115",
+        "created_at": "2026-11-25T05:29:54.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:29:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125461958472438115"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GYhMbGAdJM",
+              "end": 30,
+              "expanded_url": "https://x.com/ovocutey/status/2125461958472438115/photo/1",
+              "media_key": "3_2125461943960150016",
+              "start": 7,
+              "url": "https://t.co/GYhMbGAdJM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125461958472438115",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125461943960150016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 174,
+          "impression_count": 84260,
+          "like_count": 4763,
+          "quote_count": 19,
+          "reply_count": 27,
+          "retweet_count": 254
+        },
+        "reply_settings": "everyone",
+        "text": "只要你愿意。 https://t.co/GYhMbGAdJM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125712679935660464",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 471,
+          "like_count": 12840,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 2946
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T12:31:14.000Z",
+        "description": "奶家萌妹 奶龙是我老公（热恋中💕）\n日常分享/碎碎念/段子手   蓝v卢关💍\n谢谢你的关注和喜欢 ♡\n恶意举报我的人这辈子不能发财💢\n祝你天天开心心想事成呀！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ovocutey/pop",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ovocutey/pop",
+                "start": 0,
+                "url": "https://t.co/BGRh4lGIzb"
+              }
+            ]
+          }
+        },
+        "id": "2065049001528025088",
+        "is_identity_verified": false,
+        "location": "奶蛙帝国",
+        "most_recent_tweet_id": "2125585889174991039",
+        "name": "优乐美",
+        "pinned_tweet_id": "2124750829844681124",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065049001528025088/1789467388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119727993618829312/SPvWGaw2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4725,
+          "following_count": 1461,
+          "like_count": 12238,
+          "listed_count": 3,
+          "media_count": 1461,
+          "tweet_count": 8553
+        },
+        "url": "https://t.co/BGRh4lGIzb",
+        "username": "ovocutey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

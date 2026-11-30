@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2125517765230694458",
+    "created_at": "2026-11-25T14:42:37.000Z",
+    "display_text_range": [
+      15,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125601053253226933"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113655779085733890",
+          "start": 0,
+          "username": "Beatrice4Back"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125601053253226933",
+    "in_reply_to_user_id": "2113655779085733890",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125517765230694458",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Beatrice4Back 卧铺太小了，化重化大一点，卧铺中段记得提亮，然后刘海变厚，美颜有点开过了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1549,
+        "media_key": "3_2125517755399155712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9bIxZaMAArpCl.jpg",
+        "width": 1162
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2125517765230694458",
+        "created_at": "2026-11-25T14:42:37.000Z",
+        "display_text_range": [
+          15,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125601053253226933"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113655779085733890",
+              "start": 0,
+              "username": "Beatrice4Back"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125601053253226933",
+        "in_reply_to_user_id": "2113655779085733890",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125517765230694458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Beatrice4Back 卧铺太小了，化重化大一点，卧铺中段记得提亮，然后刘海变厚，美颜有点开过了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125517755399155712"
+          ]
+        },
+        "author_id": "2113655779085733890",
+        "conversation_id": "2125517765230694458",
+        "created_at": "2026-11-25T09:11:40.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:11:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125517765230694458"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 80,
+              "start": 71,
+              "tag": "jiraikei"
+            },
+            {
+              "end": 87,
+              "start": 81,
+              "tag": "地雷系女子"
+            },
+            {
+              "end": 92,
+              "start": 88,
+              "tag": "地雷系"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BbPMpSo2VZ",
+              "end": 116,
+              "expanded_url": "https://x.com/Beatrice4Back/status/2125517765230694458/photo/1",
+              "media_key": "3_2125517755399155712",
+              "start": 93,
+              "url": "https://t.co/BbPMpSo2VZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125517765230694458",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125517755399155712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 10907,
+          "like_count": 188,
+          "quote_count": 0,
+          "reply_count": 28,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为什么感觉什么都做了就是没有雷味\n睫毛也用了粗的 美瞳也是大直径粗锁边 刘海也尽量弄整齐了 卧蚕也够大了 眉毛也画得很细\n为什么就是差点意思\n#jiraikei #地雷系女子 #地雷系 https://t.co/BbPMpSo2VZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125601053253226933",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 471,
+          "like_count": 12830,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 2942
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T15:37:24.000Z",
+        "description": "前世@Beatrice3Mint5\n重度焦虑➕重度睡眠障碍治疗中 \n166cm/42kg/腰围56cm\n查成分回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 2,
+                "username": "Beatrice3Mint5"
+              }
+            ]
+          }
+        },
+        "id": "2113655779085733890",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125596578471915746",
+        "name": "Beatrice",
+        "pinned_tweet_id": "2113659558791127444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113655779085733890/1795426133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124872412735188992/E3gbAO8T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1999,
+          "following_count": 350,
+          "like_count": 1888,
+          "listed_count": 9,
+          "media_count": 47,
+          "tweet_count": 304
+        },
+        "url": "",
+        "username": "Beatrice4Back",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
