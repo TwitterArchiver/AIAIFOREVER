@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2129006525884912077",
+    "created_at": "2026-12-05T00:14:45.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T01:14:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129006525884912077"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1478413920956297218",
+          "start": 3,
+          "username": "43727aaaaa2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129006525884912077",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 67
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128819353730920602",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @43727aaaaa2: 不要在找借口什么心理疾病逃避了，不要再犯懒了，不要再自怜或者产生不切实际的幻想了，不会就去学，没有钱就去赚，相信我，困难只是暂时的，不要再惶惶度日了好吗，我拜托你再勇敢一点，算我求你了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2129006525884912077",
+        "created_at": "2026-12-05T00:14:45.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T01:14:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129006525884912077"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1478413920956297218",
+              "start": 3,
+              "username": "43727aaaaa2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129006525884912077",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128819353730920602",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @43727aaaaa2: 不要在找借口什么心理疾病逃避了，不要再犯懒了，不要再自怜或者产生不切实际的幻想了，不会就去学，没有钱就去赚，相信我，困难只是暂时的，不要再惶惶度日了好吗，我拜托你再勇敢一点，算我求你了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1478413920956297218",
+        "conversation_id": "2128819353730920602",
+        "created_at": "2026-12-04T11:51:00.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T12:51:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128819353730920602"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128819353730920602",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 77,
+          "impression_count": 13887,
+          "like_count": 565,
+          "quote_count": 11,
+          "reply_count": 19,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "不要在找借口什么心理疾病逃避了，不要再犯懒了，不要再自怜或者产生不切实际的幻想了，不会就去学，没有钱就去赚，相信我，困难只是暂时的，不要再惶惶度日了好吗，我拜托你再勇敢一点，算我求你了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129006525884912077",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 469,
+          "like_count": 12910,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 2564
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-04T17:12:50.000Z",
+        "description": "什么话都说",
+        "id": "1478413920956297218",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128893532190449959",
+        "name": "遗忘猫",
+        "pinned_tweet_id": "2128198781128614073",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1478413920956297218/1795754042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125133974129479680/lQiXFKZi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 36,
+          "like_count": 955,
+          "listed_count": 1,
+          "media_count": 38,
+          "tweet_count": 1109
+        },
+        "url": "",
+        "username": "43727aaaaa2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

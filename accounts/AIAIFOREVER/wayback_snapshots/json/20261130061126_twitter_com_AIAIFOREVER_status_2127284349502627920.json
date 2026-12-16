@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Caricature & Portrait",
+          "id": "1037077233070821376",
+          "name": "Caricature and portrait"
+        }
+      }
+    ],
+    "conversation_id": "2127284349502627920",
+    "created_at": "2026-11-30T06:11:26.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T07:11:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127284349502627920"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/capn_pirate/st…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/capn_pirate/status/2126923656148439547",
+          "start": 15,
+          "url": "https://t.co/jiz8RIC9Ys"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127284349502627920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126923656148439547",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你们那些吹捧ai短剧的真恶心 https://t.co/jiz8RIC9Ys"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Caricature & Portrait",
+              "id": "1037077233070821376",
+              "name": "Caricature and portrait"
+            }
+          }
+        ],
+        "conversation_id": "2127284349502627920",
+        "created_at": "2026-11-30T06:11:26.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T07:11:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127284349502627920"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/capn_pirate/st…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/capn_pirate/status/2126923656148439547",
+              "start": 15,
+              "url": "https://t.co/jiz8RIC9Ys"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127284349502627920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126923656148439547",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你们那些吹捧ai短剧的真恶心 https://t.co/jiz8RIC9Ys"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "368205513",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Caricature & Portrait",
+              "id": "1037077233070821376",
+              "name": "Caricature and portrait"
+            }
+          }
+        ],
+        "conversation_id": "2126923656148439547",
+        "created_at": "2026-11-29T06:18:10.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T07:18:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126923656148439547"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126923656148439547",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "1.黄渤等顶级男女演员也接不到戏了，演员这个职业，要死了。\n2，爱奇艺市值5亿美金，没有人充值VIP了，长视频的时代已经在中国结束了。\n3，红果的猪食产业链，异常坚固，电影的产业链被冲烂了。\n4，横店空了，棚免费也没有人拍了。\n5，所有演员的未来，是给AI授权使用肖像，精神自杀，物理赚钱。\n6，编剧工期，要求从一年变成了一个月，华人内卷真他妈恶心。\n7，一无所有的青年文艺圈人类，正好可以趁势AI化，吃掉老人。\n8，非遗传承人，实拍。\n9，电影院一个月上线的电影会越来越少，没钱，被AI冲烂了A股的电影公司。\n10，动画公司利好，因为就是一直在用A I搓，想象力的时代，没有杠杆。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1087,
+          "impression_count": 1233091,
+          "like_count": 3245,
+          "quote_count": 65,
+          "reply_count": 308,
+          "retweet_count": 332
+        },
+        "reply_settings": "everyone",
+        "text": "1.黄渤等顶级男女演员也接不到戏了，演员这个职业，要死了。\n2，爱奇艺市值5亿美金，没有人充值VIP了，长视频的时代已经在中国结束了。\n3，红果的猪食产业链，异常坚固，电影的产业链被冲烂了。\n4，横店空了，棚免费也没有人拍了。\n5，所有演员的未来，是给AI授权使用肖像，精神自杀，物理赚钱。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127284349502627920",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 471,
+          "like_count": 12852,
+          "listed_count": 0,
+          "media_count": 139,
+          "tweet_count": 2981
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-05T07:55:43.000Z",
+        "description": "",
+        "id": "368205513",
+        "is_identity_verified": true,
+        "location": "Singapore",
+        "most_recent_tweet_id": "2127257979649229028",
+        "name": "杰克船长宏观策略",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126210086435713025/OajY8hE4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163397,
+          "following_count": 96,
+          "like_count": 831,
+          "listed_count": 1564,
+          "media_count": 12758,
+          "tweet_count": 21703
+        },
+        "url": "",
+        "username": "capn_pirate",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

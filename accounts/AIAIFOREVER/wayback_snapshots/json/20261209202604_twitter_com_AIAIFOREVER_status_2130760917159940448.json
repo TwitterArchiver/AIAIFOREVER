@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130568238077820928"
+      ],
+      "media_source_tweet_id": [
+        "2130568299625038194"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "conversation_id": "2130760917159940448",
+    "created_at": "2026-12-09T20:26:04.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T21:26:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130760917159940448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2123790972442324993",
+          "start": 3,
+          "username": "fernswish"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1Rj9DbP0qW",
+          "end": 38,
+          "expanded_url": "https://x.com/fernswish/status/2130568299625038194/video/1",
+          "media_key": "13_2130568238077820928",
+          "start": 15,
+          "url": "https://t.co/1Rj9DbP0qW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130760917159940448",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2130568238077820928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1430
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130568299625038194",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fernswish: https://t.co/1Rj9DbP0qW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 51432,
+        "height": 720,
+        "media_key": "13_2130568238077820928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130568238077820928/img/9-rDsoyNGrufy5S8.jpg",
+        "public_metrics": {
+          "view_count": 44967
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130568238077820928/vid/avc1/458x270/auPTdMmQ3wicpiyO.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130568238077820928/vid/avc1/610x360/R43m3ojwcwbIAwwl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130568238077820928/vid/avc1/1222x720/MtsxAi7hHq08BIr6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130568238077820928/pl/-nbVlst0qObXuVYw.m3u8?v=cfc"
+          }
+        ],
+        "width": 1222
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130568238077820928"
+          ],
+          "media_source_tweet_id": [
+            "2130568299625038194"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "conversation_id": "2130760917159940448",
+        "created_at": "2026-12-09T20:26:04.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T21:26:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130760917159940448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2123790972442324993",
+              "start": 3,
+              "username": "fernswish"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1Rj9DbP0qW",
+              "end": 38,
+              "expanded_url": "https://x.com/fernswish/status/2130568299625038194/video/1",
+              "media_key": "13_2130568238077820928",
+              "start": 15,
+              "url": "https://t.co/1Rj9DbP0qW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130760917159940448",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2130568238077820928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1430
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130568299625038194",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fernswish: https://t.co/1Rj9DbP0qW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130568238077820928"
+          ]
+        },
+        "author_id": "2123790972442324993",
+        "conversation_id": "2130568299625038194",
+        "created_at": "2026-12-09T07:40:41.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:40:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130568299625038194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1Rj9DbP0qW",
+              "end": 23,
+              "expanded_url": "https://x.com/fernswish/status/2130568299625038194/video/1",
+              "media_key": "13_2130568238077820928",
+              "start": 0,
+              "url": "https://t.co/1Rj9DbP0qW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130568299625038194",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2130568238077820928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 786,
+          "impression_count": 172091,
+          "like_count": 7475,
+          "quote_count": 178,
+          "reply_count": 10,
+          "retweet_count": 1430
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/1Rj9DbP0qW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130760917159940448",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 466,
+          "like_count": 12952,
+          "listed_count": 1,
+          "media_count": 65,
+          "tweet_count": 2571
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-20T14:52:06.000Z",
+        "description": "for the things i like...",
+        "id": "2123790972442324993",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130568299625038194",
+        "name": "...",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123790972442324993/1795957793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127027062804545536/ehLj4zG0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 0,
+          "like_count": 161,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 30
+        },
+        "url": "",
+        "username": "fernswish",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

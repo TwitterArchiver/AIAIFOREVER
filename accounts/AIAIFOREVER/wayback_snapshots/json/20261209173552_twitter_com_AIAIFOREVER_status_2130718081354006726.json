@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2130718081354006726",
+    "created_at": "2026-12-09T17:35:52.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T18:35:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130718081354006726"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/33xuyuan/statu…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/33xuyuan/status/2130649973939437626",
+          "start": 14,
+          "url": "https://t.co/48t7H2DsyS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130718081354006726",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130649973939437626",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真的很想把这些人全部砸4 https://t.co/48t7H2DsyS"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2130718081354006726",
+        "created_at": "2026-12-09T17:35:52.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:35:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130718081354006726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/33xuyuan/statu…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/33xuyuan/status/2130649973939437626",
+              "start": 14,
+              "url": "https://t.co/48t7H2DsyS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130718081354006726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130649973939437626",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真的很想把这些人全部砸4 https://t.co/48t7H2DsyS"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122642254296928257",
+        "conversation_id": "2130649973939437626",
+        "created_at": "2026-12-09T13:05:14.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:05:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130649973939437626"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130649973939437626",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 21522,
+          "like_count": 300,
+          "quote_count": 1,
+          "reply_count": 25,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我每次刷到那种留子吐槽吃不到好吃的的视频，我就特乐意打开评论区看一群ip为河南河北山东广东黑龙江的发自己那家常菜给ip为美国法国英国的炫耀，然后再看这群留子回复他们“啊啊啊好羡慕”，然后再看他们回复留子“你先回来”。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130718081354006726",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 466,
+          "like_count": 12895,
+          "listed_count": 1,
+          "media_count": 65,
+          "tweet_count": 2564
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T10:47:15.000Z",
+        "description": "只是在跟自己说话\n私信不怎么看 不加x外lx\nhttps://t.co/2ZAxlA47lz可以跟我玩",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tianqiao",
+                "end": 46,
+                "expanded_url": "https://ngl.link/tianqiao",
+                "start": 23,
+                "url": "https://t.co/2ZAxlA47lz"
+              }
+            ]
+          }
+        },
+        "id": "2122642254296928257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130703982817579309",
+        "name": "甜巧",
+        "pinned_tweet_id": "2127710752014475330",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122642254296928257/1795417736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124891924930949121/XlkiBJOR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 303,
+          "following_count": 36,
+          "like_count": 1348,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2504
+        },
+        "url": "",
+        "username": "33xuyuan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

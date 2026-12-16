@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131703949942243328"
+      ],
+      "media_source_tweet_id": [
+        "2131703973086462309"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "conversation_id": "2131773104527720957",
+    "created_at": "2026-12-12T15:28:09.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T16:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131773104527720957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1433563153661509644",
+          "start": 3,
+          "username": "sakura_apple_7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CUpa5FdfJt",
+          "end": 56,
+          "expanded_url": "https://x.com/sakura_apple_7/status/2131703973086462309/photo/1",
+          "media_key": "3_2131703949942243328",
+          "start": 33,
+          "url": "https://t.co/CUpa5FdfJt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131773104527720957",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131703949942243328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 132
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131703973086462309",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sakura_apple_7: C109本の表紙です🌈🌈 https://t.co/CUpa5FdfJt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3624,
+        "media_key": "3_2131703949942243328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVVcr6awAAhzjN.jpg",
+        "width": 2591
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131703949942243328"
+          ],
+          "media_source_tweet_id": [
+            "2131703973086462309"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "conversation_id": "2131773104527720957",
+        "created_at": "2026-12-12T15:28:09.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T16:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131773104527720957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1433563153661509644",
+              "start": 3,
+              "username": "sakura_apple_7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CUpa5FdfJt",
+              "end": 56,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2131703973086462309/photo/1",
+              "media_key": "3_2131703949942243328",
+              "start": 33,
+              "url": "https://t.co/CUpa5FdfJt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131773104527720957",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131703949942243328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 132
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131703973086462309",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sakura_apple_7: C109本の表紙です🌈🌈 https://t.co/CUpa5FdfJt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131703949942243328"
+          ]
+        },
+        "author_id": "1433563153661509644",
+        "conversation_id": "2131703973086462309",
+        "created_at": "2026-12-12T10:53:26.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T11:53:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131703973086462309"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CUpa5FdfJt",
+              "end": 36,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2131703973086462309/photo/1",
+              "media_key": "3_2131703949942243328",
+              "start": 13,
+              "url": "https://t.co/CUpa5FdfJt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131703973086462309",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131703949942243328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 70,
+          "impression_count": 9017,
+          "like_count": 759,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 132
+        },
+        "reply_settings": "everyone",
+        "text": "C109本の表紙です🌈🌈 https://t.co/CUpa5FdfJt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131773104527720957",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 472,
+          "like_count": 12867,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 2589
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-02T22:51:15.000Z",
+        "description": "絵を描くカメラマンです✨✨\nイラスト🌈🌈(2021年1月～)\nコスプレ撮影📷📷(2025年12月～)\n\n🖼️イラストはハイライトへ\n絵専用→@sakura_apple_8\nコス写真→@sakura_apple_9\n\n📷作例タグ\n#東雲さくらふぉと 自分で掲載\n#東雲さくら写真館 モデル様が掲載",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 123,
+                "start": 114,
+                "tag": "東雲さくらふぉと"
+              },
+              {
+                "end": 139,
+                "start": 130,
+                "tag": "東雲さくら写真館"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 85,
+                "start": 70,
+                "username": "sakura_apple_8"
+              },
+              {
+                "end": 106,
+                "start": 91,
+                "username": "sakura_apple_9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/sakuraapple7",
+                "end": 23,
+                "expanded_url": "https://lit.link/sakuraapple7",
+                "start": 0,
+                "url": "https://t.co/uQS0v8wAL7"
+              }
+            ]
+          }
+        },
+        "id": "1433563153661509644",
+        "is_identity_verified": false,
+        "location": "TOKYO JAPAN",
+        "most_recent_tweet_id": "2131772605720035753",
+        "name": "東雲さくら C109 火曜日 西2 う07a",
+        "pinned_tweet_id": "2131703973086462309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1433563153661509644/1745101952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1772591803910524928/0AtoIiXD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36037,
+          "following_count": 3462,
+          "like_count": 169562,
+          "listed_count": 287,
+          "media_count": 4560,
+          "tweet_count": 41072
+        },
+        "url": "https://t.co/uQS0v8wAL7",
+        "username": "sakura_apple_7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

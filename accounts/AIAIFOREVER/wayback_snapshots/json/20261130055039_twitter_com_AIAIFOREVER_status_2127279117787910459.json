@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127062281171456000"
+      ],
+      "media_source_tweet_id": [
+        "2127062296962924923"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127279117787910459",
+    "created_at": "2026-11-30T05:50:39.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T06:50:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127279117787910459"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1681716872415440896",
+          "start": 3,
+          "username": "Ajs_ririka"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/h5masoFcLF",
+          "end": 67,
+          "expanded_url": "https://x.com/Ajs_ririka/status/2127062296962924923/photo/1",
+          "media_key": "3_2127062281171456000",
+          "start": 44,
+          "url": "https://t.co/h5masoFcLF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127279117787910459",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127062281171456000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127062296962924923",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ajs_ririka: 自介\n其实你们都知道了对吧( ´▽｀)\n不过欢迎转发（ https://t.co/h5masoFcLF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1261,
+        "media_key": "3_2127062281171456000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYTX4ARbUAAiHgV.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127062281171456000"
+          ],
+          "media_source_tweet_id": [
+            "2127062296962924923"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127279117787910459",
+        "created_at": "2026-11-30T05:50:39.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T06:50:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127279117787910459"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1681716872415440896",
+              "start": 3,
+              "username": "Ajs_ririka"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h5masoFcLF",
+              "end": 67,
+              "expanded_url": "https://x.com/Ajs_ririka/status/2127062296962924923/photo/1",
+              "media_key": "3_2127062281171456000",
+              "start": 44,
+              "url": "https://t.co/h5masoFcLF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127279117787910459",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127062281171456000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127062296962924923",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ajs_ririka: 自介\n其实你们都知道了对吧( ´▽｀)\n不过欢迎转发（ https://t.co/h5masoFcLF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127062281171456000"
+          ]
+        },
+        "author_id": "1681716872415440896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127062296962924923",
+        "created_at": "2026-11-29T15:29:05.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:29:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127062296962924923"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/h5masoFcLF",
+              "end": 51,
+              "expanded_url": "https://x.com/Ajs_ririka/status/2127062296962924923/photo/1",
+              "media_key": "3_2127062281171456000",
+              "start": 28,
+              "url": "https://t.co/h5masoFcLF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127062296962924923",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127062281171456000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 730,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "自介\n其实你们都知道了对吧( ´▽｀)\n不过欢迎转发（ https://t.co/h5masoFcLF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127279117787910459",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 471,
+          "like_count": 12850,
+          "listed_count": 0,
+          "media_count": 139,
+          "tweet_count": 2980
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-19T17:25:30.000Z",
+        "description": "流浪猫的爱和被丢掉的花一样\n只适合出现在垃圾桶里",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ajs_ririka",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ajs_ririka",
+                "start": 0,
+                "url": "https://t.co/5V4ZiY9GOF"
+              }
+            ]
+          }
+        },
+        "id": "1681716872415440896",
+        "is_identity_verified": false,
+        "location": "精神世界",
+        "most_recent_tweet_id": "2127262271248425113",
+        "name": "Ririka",
+        "pinned_tweet_id": "2127062296962924923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1681716872415440896/1763025470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109333063809568770/wwbvHrka_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 735,
+          "following_count": 1364,
+          "like_count": 44332,
+          "listed_count": 1,
+          "media_count": 1227,
+          "tweet_count": 25564
+        },
+        "url": "https://t.co/5V4ZiY9GOF",
+        "username": "Ajs_ririka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

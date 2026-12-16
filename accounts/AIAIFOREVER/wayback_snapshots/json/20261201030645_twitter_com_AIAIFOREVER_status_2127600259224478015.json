@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2119660805633564784",
+    "created_at": "2026-12-01T03:06:45.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T04:06:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127600259224478015"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "837834112022958081",
+          "start": 0,
+          "username": "njallwelljr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127600259224478015",
+    "in_reply_to_user_id": "837834112022958081",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124558356832743834",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@njallwelljr 谢谢w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2119660805633564784",
+        "created_at": "2026-12-01T03:06:45.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:06:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127600259224478015"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "837834112022958081",
+              "start": 0,
+              "username": "njallwelljr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127600259224478015",
+        "in_reply_to_user_id": "837834112022958081",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124558356832743834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@njallwelljr 谢谢w"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "837834112022958081",
+        "conversation_id": "2119660805633564784",
+        "created_at": "2026-11-22T17:39:19.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:39:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124558356832743834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071924874163912704",
+              "start": 0,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124558356832743834",
+        "in_reply_to_user_id": "2071924874163912704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119660805633564784",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AIAIFOREVER 好可爱的maki"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127600259224478015",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 469,
+          "like_count": 12879,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 2939
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-03-04T01:16:33.000Z",
+        "description": "这么好奇？",
+        "id": "837834112022958081",
+        "is_identity_verified": false,
+        "location": "深圳",
+        "most_recent_tweet_id": "2124558356832743834",
+        "name": "kk",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/837834112022958081/1688985135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1703078612080226304/rHi9omCy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 1155,
+          "like_count": 1384,
+          "listed_count": 2,
+          "media_count": 18,
+          "tweet_count": 342
+        },
+        "url": "",
+        "username": "njallwelljr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

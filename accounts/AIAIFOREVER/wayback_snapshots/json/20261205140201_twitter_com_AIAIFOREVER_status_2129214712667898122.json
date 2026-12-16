@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2129214712667898122",
+    "created_at": "2026-12-05T14:02:01.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T15:02:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129214712667898122"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/plzjustluvmeqw…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/plzjustluvmeqwq/status/2128933455279067424",
+          "start": 4,
+          "url": "https://t.co/2AhLUZ1Pui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129214712667898122",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128933455279067424",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好羡慕 https://t.co/2AhLUZ1Pui"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2128933413298339840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYt9qOobgAAX_Iz.jpg",
+        "width": 3024
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2128933435880435712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYt9riwa8AAoIcs.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2129214712667898122",
+        "created_at": "2026-12-05T14:02:01.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:02:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129214712667898122"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/plzjustluvmeqw…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/plzjustluvmeqwq/status/2128933455279067424",
+              "start": 4,
+              "url": "https://t.co/2AhLUZ1Pui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129214712667898122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128933455279067424",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好羡慕 https://t.co/2AhLUZ1Pui"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128933413298339840",
+            "3_2128933435880435712"
+          ]
+        },
+        "author_id": "1596489618429562882",
+        "conversation_id": "2128933455279067424",
+        "created_at": "2026-12-04T19:24:24.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T20:24:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128933455279067424"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FYEsMt6Fty",
+              "end": 39,
+              "expanded_url": "https://x.com/plzjustluvmeqwq/status/2128933455279067424/photo/1",
+              "media_key": "3_2128933413298339840",
+              "start": 16,
+              "url": "https://t.co/FYEsMt6Fty"
+            },
+            {
+              "display_url": "pic.x.com/FYEsMt6Fty",
+              "end": 39,
+              "expanded_url": "https://x.com/plzjustluvmeqwq/status/2128933455279067424/photo/2",
+              "media_key": "3_2128933435880435712",
+              "start": 16,
+              "url": "https://t.co/FYEsMt6Fty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128933455279067424",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128933413298339840"
+          },
+          {
+            "media_key": "3_2128933435880435712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 10307,
+          "like_count": 922,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "被漂亮的裙子包围感觉很幸福呀… https://t.co/FYEsMt6Fty"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129214712667898122",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 580,
+          "following_count": 468,
+          "like_count": 12908,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 2567
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T13:03:22.000Z",
+        "description": "我就想没出息的窝囊的活着",
+        "id": "1596489618429562882",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129202844872200543",
+        "name": "cryingsilence",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596489618429562882/1789849729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101408190495944704/gpQOJuWk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2977,
+          "following_count": 266,
+          "like_count": 9235,
+          "listed_count": 6,
+          "media_count": 589,
+          "tweet_count": 4488
+        },
+        "url": "",
+        "username": "plzjustluvmeqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

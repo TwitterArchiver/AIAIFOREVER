@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127623507156848640"
+      ],
+      "media_source_tweet_id": [
+        "2127623586836094993"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127689460502450459",
+    "created_at": "2026-12-01T09:01:12.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:01:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127689460502450459"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1586360762276409345",
+          "start": 3,
+          "username": "MochiAnna_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MlqRjl4QAZ",
+          "end": 52,
+          "expanded_url": "https://x.com/MochiAnna_/status/2127623586836094993/video/1",
+          "media_key": "13_2127623507156848640",
+          "start": 29,
+          "url": "https://t.co/MlqRjl4QAZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127689460502450459",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2127623507156848640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1018
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127623586836094993",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MochiAnna_: morning guys https://t.co/MlqRjl4QAZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28490,
+        "height": 720,
+        "media_key": "13_2127623507156848640",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127623507156848640/img/JATXnYNcoK709Pl3.jpg",
+        "public_metrics": {
+          "view_count": 32815
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127623507156848640/vid/avc1/320x320/4jfgIsS6C48A83xl.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127623507156848640/vid/avc1/540x540/_nrtP-mqRYoLMk_J.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127623507156848640/vid/avc1/720x720/JJ75Kp0j4dmxrsoD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127623507156848640/pl/Bpu_Uj7I9UBEM5RO.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127623507156848640"
+          ],
+          "media_source_tweet_id": [
+            "2127623586836094993"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127689460502450459",
+        "created_at": "2026-12-01T09:01:12.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:01:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127689460502450459"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1586360762276409345",
+              "start": 3,
+              "username": "MochiAnna_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MlqRjl4QAZ",
+              "end": 52,
+              "expanded_url": "https://x.com/MochiAnna_/status/2127623586836094993/video/1",
+              "media_key": "13_2127623507156848640",
+              "start": 29,
+              "url": "https://t.co/MlqRjl4QAZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127689460502450459",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2127623507156848640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1018
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127623586836094993",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MochiAnna_: morning guys https://t.co/MlqRjl4QAZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127623507156848640"
+          ]
+        },
+        "author_id": "1586360762276409345",
+        "conversation_id": "2127623586836094993",
+        "created_at": "2026-12-01T04:39:27.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T05:39:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127623586836094993"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MlqRjl4QAZ",
+              "end": 36,
+              "expanded_url": "https://x.com/MochiAnna_/status/2127623586836094993/video/1",
+              "media_key": "13_2127623507156848640",
+              "start": 13,
+              "url": "https://t.co/MlqRjl4QAZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127623586836094993",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2127623507156848640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 896,
+          "impression_count": 61315,
+          "like_count": 6150,
+          "quote_count": 22,
+          "reply_count": 16,
+          "retweet_count": 1018
+        },
+        "reply_settings": "everyone",
+        "text": "morning guys https://t.co/MlqRjl4QAZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127689460502450459",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 469,
+          "like_count": 12891,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 2939
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-29T14:14:31.000Z",
+        "description": "personal acc | heavy rt | seiyuu and idol stuff",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "anilist.co/user/MochiAnna/",
+                "end": 23,
+                "expanded_url": "https://anilist.co/user/MochiAnna/",
+                "start": 0,
+                "url": "https://t.co/OllIwgC9cV"
+              }
+            ]
+          }
+        },
+        "id": "1586360762276409345",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127669036104519967",
+        "name": "Mochi Anna",
+        "pinned_tweet_id": "1889211642623447081",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586360762276409345/1792846591",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112550696461668352/9eTdC0x7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 734,
+          "following_count": 1344,
+          "like_count": 228945,
+          "listed_count": 2,
+          "media_count": 5929,
+          "tweet_count": 91691
+        },
+        "url": "https://t.co/OllIwgC9cV",
+        "username": "MochiAnna_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

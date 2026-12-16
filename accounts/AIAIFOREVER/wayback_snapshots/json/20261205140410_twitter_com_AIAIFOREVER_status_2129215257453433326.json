@@ -1,0 +1,750 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128900294348349440"
+      ],
+      "media_source_tweet_id": [
+        "2128900304372736265"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "980815136276430848",
+          "name": "Love Live!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2129215257453433326",
+    "created_at": "2026-12-05T14:04:10.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T15:04:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129215257453433326"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 60,
+          "start": 56,
+          "tag": "虹ヶ咲"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1433563153661509644",
+          "start": 3,
+          "username": "sakura_apple_7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/X3eRgwntqF",
+          "end": 84,
+          "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/1",
+          "media_key": "3_2128900294348349440",
+          "start": 61,
+          "url": "https://t.co/X3eRgwntqF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129215257453433326",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128900294348349440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 352
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128900304372736265",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sakura_apple_7: NEO SKY, NEO MAP! 13人バージョン その4\n🌈🌈🌈\n\n#虹ヶ咲 https://t.co/X3eRgwntqF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2426,
+        "media_key": "3_2128900294348349440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfic7boAAuJ7o.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294255992832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtficlaYAAfs1t.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294348283904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfic7aoAA_ZYd.jpg",
+        "width": 510
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294352510976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfic8bIAAgssG.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294256025600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtficla4AAhLuZ.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294356660224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfic9acAA4k9J.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294256041984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtficlbIAA0Lms.jpg",
+        "width": 510
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294251819008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfickasAAtr3j.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294243487744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtficibkAAXVbJ.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294251814912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfickaoAAEiEL.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294373416960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfidBaIAARnLs.jpg",
+        "width": 510
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294243446784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtficia8AAbt_A.jpg",
+        "width": 509
+      },
+      {
+        "height": 2426,
+        "media_key": "3_2128900294239219712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtfichacAANhyS.jpg",
+        "width": 509
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128900294348349440"
+          ],
+          "media_source_tweet_id": [
+            "2128900304372736265"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2129215257453433326",
+        "created_at": "2026-12-05T14:04:10.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:04:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129215257453433326"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 60,
+              "start": 56,
+              "tag": "虹ヶ咲"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1433563153661509644",
+              "start": 3,
+              "username": "sakura_apple_7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 84,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/1",
+              "media_key": "3_2128900294348349440",
+              "start": 61,
+              "url": "https://t.co/X3eRgwntqF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129215257453433326",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128900294348349440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 352
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128900304372736265",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sakura_apple_7: NEO SKY, NEO MAP! 13人バージョン その4\n🌈🌈🌈\n\n#虹ヶ咲 https://t.co/X3eRgwntqF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128900294348349440",
+            "3_2128900294255992832",
+            "3_2128900294348283904",
+            "3_2128900294352510976",
+            "3_2128900294256025600",
+            "3_2128900294356660224",
+            "3_2128900294256041984",
+            "3_2128900294251819008",
+            "3_2128900294243487744",
+            "3_2128900294251814912",
+            "3_2128900294373416960",
+            "3_2128900294243446784",
+            "3_2128900294239219712"
+          ]
+        },
+        "author_id": "1433563153661509644",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "980815136276430848",
+              "name": "Love Live!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2128900304372736265",
+        "created_at": "2026-12-04T17:12:40.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T18:12:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128900304372736265"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 40,
+              "start": 36,
+              "tag": "虹ヶ咲"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/1",
+              "media_key": "3_2128900294348349440",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/2",
+              "media_key": "3_2128900294255992832",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/3",
+              "media_key": "3_2128900294348283904",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/4",
+              "media_key": "3_2128900294352510976",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/5",
+              "media_key": "3_2128900294256025600",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/6",
+              "media_key": "3_2128900294356660224",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/7",
+              "media_key": "3_2128900294256041984",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/8",
+              "media_key": "3_2128900294251819008",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/9",
+              "media_key": "3_2128900294243487744",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/10",
+              "media_key": "3_2128900294251814912",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/11",
+              "media_key": "3_2128900294373416960",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/12",
+              "media_key": "3_2128900294243446784",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            },
+            {
+              "display_url": "pic.x.com/X3eRgwntqF",
+              "end": 64,
+              "expanded_url": "https://x.com/sakura_apple_7/status/2128900304372736265/photo/13",
+              "media_key": "3_2128900294239219712",
+              "start": 41,
+              "url": "https://t.co/X3eRgwntqF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128900304372736265",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128900294348349440"
+          },
+          {
+            "media_key": "3_2128900294255992832"
+          },
+          {
+            "media_key": "3_2128900294348283904"
+          },
+          {
+            "media_key": "3_2128900294352510976"
+          },
+          {
+            "media_key": "3_2128900294256025600"
+          },
+          {
+            "media_key": "3_2128900294356660224"
+          },
+          {
+            "media_key": "3_2128900294256041984"
+          },
+          {
+            "media_key": "3_2128900294251819008"
+          },
+          {
+            "media_key": "3_2128900294243487744"
+          },
+          {
+            "media_key": "3_2128900294251814912"
+          },
+          {
+            "media_key": "3_2128900294373416960"
+          },
+          {
+            "media_key": "3_2128900294243446784"
+          },
+          {
+            "media_key": "3_2128900294239219712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 147,
+          "impression_count": 21481,
+          "like_count": 2039,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 352
+        },
+        "reply_settings": "everyone",
+        "text": "NEO SKY, NEO MAP! 13人バージョン その4\n🌈🌈🌈\n\n#虹ヶ咲 https://t.co/X3eRgwntqF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129215257453433326",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 580,
+          "following_count": 468,
+          "like_count": 12908,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 2568
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-02T22:51:15.000Z",
+        "description": "絵を描くカメラマンです✨✨\nイラスト🌈🌈(2021年1月～)\nコスプレ撮影📷📷(2025年12月～)\n\n🖼️イラストはハイライトへ\n\n📷作例タグ\n#東雲さくらの撮影記録(レイヤー様掲載分) \n#東雲さくらふぉと(私掲載分)\n#東雲のぬいかつ\nコスプレ撮影に関してはリットリンクに記載！\n\n🔔通知相互様のみ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 84,
+                "start": 73,
+                "tag": "東雲さくらの撮影記録"
+              },
+              {
+                "end": 105,
+                "start": 96,
+                "tag": "東雲さくらふぉと"
+              },
+              {
+                "end": 120,
+                "start": 112,
+                "tag": "東雲のぬいかつ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/sakuraapple7",
+                "end": 23,
+                "expanded_url": "https://lit.link/sakuraapple7",
+                "start": 0,
+                "url": "https://t.co/uQS0v8wAL7"
+              }
+            ]
+          }
+        },
+        "id": "1433563153661509644",
+        "is_identity_verified": false,
+        "location": "TOKYO JAPAN",
+        "most_recent_tweet_id": "2129026407049400569",
+        "name": "東雲さくら C109 火曜日 西2 う07a",
+        "pinned_tweet_id": "2103425779015270481",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1433563153661509644/1745101952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1772591803910524928/0AtoIiXD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35853,
+          "following_count": 3387,
+          "like_count": 168593,
+          "listed_count": 288,
+          "media_count": 4541,
+          "tweet_count": 40944
+        },
+        "url": "https://t.co/uQS0v8wAL7",
+        "username": "sakura_apple_7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

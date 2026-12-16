@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1705921047856656384"
+      ],
+      "media_source_tweet_id": [
+        "1705921348458237962"
+      ]
+    },
+    "author_id": "2071924874163912704",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2128023679338696993",
+    "created_at": "2026-12-02T07:09:16.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T08:09:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128023679338696993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2560221420",
+          "start": 3,
+          "username": "kireha0731"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pCjCMPk10D",
+          "end": 48,
+          "expanded_url": "https://x.com/kireha0731/status/1705921348458237962/photo/1",
+          "media_key": "3_1705921047856656384",
+          "start": 25,
+          "url": "https://t.co/pCjCMPk10D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128023679338696993",
+    "lang": "de",
+    "media_metadata": [
+      {
+        "media_key": "3_1705921047856656384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1866
+    },
+    "referenced_tweets": [
+      {
+        "id": "1705921348458237962",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kireha0731: rkgk...🤫 https://t.co/pCjCMPk10D"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2820,
+        "media_key": "3_1705921047856656384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/F6ymJ5hbsAA0qMK.jpg",
+        "width": 3895
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1705921047856656384"
+          ],
+          "media_source_tweet_id": [
+            "1705921348458237962"
+          ]
+        },
+        "author_id": "2071924874163912704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2128023679338696993",
+        "created_at": "2026-12-02T07:09:16.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128023679338696993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2560221420",
+              "start": 3,
+              "username": "kireha0731"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pCjCMPk10D",
+              "end": 48,
+              "expanded_url": "https://x.com/kireha0731/status/1705921348458237962/photo/1",
+              "media_key": "3_1705921047856656384",
+              "start": 25,
+              "url": "https://t.co/pCjCMPk10D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128023679338696993",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "3_1705921047856656384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1866
+        },
+        "referenced_tweets": [
+          {
+            "id": "1705921348458237962",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kireha0731: rkgk...🤫 https://t.co/pCjCMPk10D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1705921047856656384"
+          ]
+        },
+        "author_id": "2560221420",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "1705921348458237962",
+        "created_at": "2023-09-24T12:25:18.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2023-09-24T13:25:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1705921348458237962"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pCjCMPk10D",
+              "end": 32,
+              "expanded_url": "https://x.com/kireha0731/status/1705921348458237962/photo/1",
+              "media_key": "3_1705921047856656384",
+              "start": 9,
+              "url": "https://t.co/pCjCMPk10D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1705921348458237962",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "3_1705921047856656384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1247,
+          "impression_count": 339010,
+          "like_count": 12763,
+          "quote_count": 48,
+          "reply_count": 24,
+          "retweet_count": 1866
+        },
+        "reply_settings": "everyone",
+        "text": "rkgk...🤫 https://t.co/pCjCMPk10D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128023679338696993",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 470,
+          "like_count": 12919,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 2947
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-06-11T00:57:16.000Z",
+        "description": "ようりこ⚓🌸ずっと応援する！ようりこ最高！神推し！ようりこダーーーイスキ！\nAqoursも大好きだーーー！！！♪ \n逢田さん❤\nBOOTH(不定期)：https://t.co/KsPYjlezfI\n気分屋／アイプラ／FGO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "sweetparty.booth.pm",
+                "end": 98,
+                "expanded_url": "http://sweetparty.booth.pm",
+                "start": 75,
+                "url": "https://t.co/KsPYjlezfI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "http://www.pixiv.net/member.php?id=3246385",
+                "start": 0,
+                "url": "https://t.co/yrMngUrD78"
+              }
+            ]
+          }
+        },
+        "id": "2560221420",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127966600724893810",
+        "name": "ゆち",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2560221420/1648853674",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044793403150680064/GKkRSZhO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40903,
+          "following_count": 661,
+          "like_count": 8291,
+          "listed_count": 410,
+          "media_count": 1402,
+          "tweet_count": 8726
+        },
+        "url": "https://t.co/yrMngUrD78",
+        "username": "kireha0731",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

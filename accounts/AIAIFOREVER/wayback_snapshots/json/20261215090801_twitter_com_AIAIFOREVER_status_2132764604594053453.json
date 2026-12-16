@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2071924874163912704",
+    "conversation_id": "2132764604594053453",
+    "created_at": "2026-12-15T09:08:01.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T10:08:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132764604594053453"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/i/status/21325…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/i/status/2132515904386949248",
+          "start": 18,
+          "url": "https://t.co/8ddd14od3p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132764604594053453",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132515904386949248",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有这么多人会认同这种文案真的很恐怖 https://t.co/8ddd14od3p"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071924874163912704",
+        "conversation_id": "2132764604594053453",
+        "created_at": "2026-12-15T09:08:01.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T10:08:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132764604594053453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/status/21325…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/i/status/2132515904386949248",
+              "start": 18,
+              "url": "https://t.co/8ddd14od3p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132764604594053453",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132515904386949248",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有这么多人会认同这种文案真的很恐怖 https://t.co/8ddd14od3p"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997985969958699008",
+        "conversation_id": "2132515904386949248",
+        "created_at": "2026-12-14T16:39:46.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T17:39:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132515904386949248"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132515904386949248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 46,
+          "impression_count": 22104,
+          "like_count": 715,
+          "quote_count": 20,
+          "reply_count": 24,
+          "retweet_count": 105
+        },
+        "reply_settings": "everyone",
+        "text": "我需要一段想跑路就跑路  想耍起就耍起的感情  我低精力了我们就拜拜  我高需求了我们就说句想你重新开始  但是分开期间不可以找其他人  然后你还必须一直给我发消息  我想回就回 不想回假装没看见  然后偶尔我们还要虐恋一下  恨海情天一下  不然我会觉得无聊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n@woodburninbox\n🚪52/128",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 40,
+                "username": "woodburninbox"
+              }
+            ]
+          }
+        },
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132764604594053453",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "pinned_tweet_id": "2119660805633564784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 647,
+          "following_count": 470,
+          "like_count": 12876,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 2584
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-08T11:05:58.000Z",
+        "description": "互fo免🚪丨两个天使女孩@Ri0trix @Zoeeef2l1丨你们都是我的互联网好朋友 我只是搬搬文案而已 自己写的屈指可数。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 12,
+                "username": "Ri0trix"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "Zoeeef2l1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zane66050",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zane66050",
+                "start": 0,
+                "url": "https://t.co/gLkGOZQqmD"
+              }
+            ]
+          }
+        },
+        "id": "1997985969958699008",
+        "is_identity_verified": false,
+        "location": "🚪绿",
+        "most_recent_tweet_id": "2132684663051387075",
+        "name": "你说我的爱像溃疡",
+        "pinned_tweet_id": "2131712173525311540",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997985969958699008/1768111720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004335137757290497/NlFGw2X2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9596,
+          "following_count": 273,
+          "like_count": 8310,
+          "listed_count": 7,
+          "media_count": 29,
+          "tweet_count": 3157
+        },
+        "url": "https://t.co/gLkGOZQqmD",
+        "username": "ZaneTuT8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
